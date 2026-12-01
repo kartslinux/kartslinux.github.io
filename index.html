@@ -7,9 +7,12 @@
   <link rel="icon" href="favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="tux.png?v=2">
   <style>
-    body { font-family: system-ui, sans-serif; line-height: 1.5; max-width: 1100px; margin: 0 auto; padding: 20px; color: #1a202c; background: #f4f6f9; }
+    body {
+      font-family: system-ui, sans-serif; line-height: 1.5; max-width: 1100px; margin: 0 auto; padding: 20px; color: #1a202c; background-color: #f4f6f9;
+      background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://w3.org d='M10 10h20v20h20M70 10v30h20M10 70h30v20M60 80h30' fill='none' stroke='%232b6cb0' stroke-width='1.5' stroke-opacity='0.06'/%3E%3Ccircle cx='10' cy='10' r='2.5' fill='%232b6cb0' fill-opacity='0.08'/%3E%3Ccircle cx='50' cy='30' r='2.5' fill='%232b6cb0' fill-opacity='0.08'/%3E%3Ccircle cx='70' cy='10' r='2.5' fill='%232b6cb0' fill-opacity='0.08'/%3E%3Ccircle cx='40' cy='90' r='2.5' fill='%232b6cb0' fill-opacity='0.08'/%3E%3C/svg%3E");
+    }
     header { background: linear-gradient(135deg, #bee3f8 0%, #90cdf4 100%); color: #1a365d; padding: 24px; border-radius: 10px; margin-bottom: 24px; border: 1px solid #63b3ed; display: flex; align-items: center; gap: 18px; }
-    header img { width: 60px; height: 60px; object-fit: contain; }
+    header img { width: 60px; height: 60px; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15)); }
     header h1 { margin: 0 0 6px 0; font-size: 1.7rem; color: #1a365d; }
     header p { margin: 0; color: #2c5282; }
     .table-wrap { overflow-x: auto; background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-bottom: 28px; }
@@ -25,13 +28,13 @@
     .badge { display: inline-block; padding: 5px 10px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
     .badge.deb { background: #fed7e2; color: #97266d; border: 1px solid #fbb6ce; }
     .badge.rpm { background: #fed7d7; color: #9b2c2c; border: 1px solid #feb2b2; }
+    .badge.arch { background: #ebf8ff; color: #1793d1; border: 1px solid #90cdf4; }
     .badge.bin { background: #e2e8f0; color: #2d3748; border: 1px solid #cbd5e0; }
     .dropdown-content { display: none; position: absolute; right: 0; background: #fff; min-width: 220px; box-shadow: 0 8px 20px rgba(0,0,0,0.18); border-radius: 8px; z-index: 100; border: 1px solid #e2e8f0; }
     .dropdown:hover .dropdown-content { display: block; }
     .dd-title { background: #edf2f7; padding: 7px 12px; font-size: 0.75rem; font-weight: 700; color: #4a5568; text-transform: uppercase; }
     .dropdown-content a { color: #2d3748; padding: 8px 12px; text-decoration: none; display: block; font-size: 0.86rem; border-bottom: 1px solid #f7fafc; }
     .dropdown-content a:hover { background: #ebf8ff; color: #2b6cb0; }
-    .dropdown-content a.all-link { background: #f8fafc; font-weight: 600; color: #3182ce; }
     .box { background: #fff; padding: 20px 24px; border-radius: 10px; border-left: 5px solid #3182ce; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
     .box h2 { margin-top: 0; font-size: 1.2rem; color: #2d3748; }
     .disclaimer { border-left-color: #e53e3e; background: #fff5f5; }
@@ -40,7 +43,7 @@
 </head>
 <body>
   <header>
-     <img src="tux.png" alt="KArt's Linux Tux">
+    <img src="tux.png" alt="KArt's Linux Tux">
     <div>
       <h1>KArt's Linux – Custom Kernel Catalog</h1>
       <p>Current Stable Line: <strong>Linux 7.3.7</strong> &bull; Security-hardened &amp; performance-tuned kernels</p>
@@ -86,11 +89,12 @@
   <div class="box">
     <h2>📘 Technical Guide &amp; Package Overview</h2>
     <ul>
-      <li><strong>linux-image-*.deb / kernel-*.rpm:</strong> Core compiled kernel (<code>vmlinuz</code>) and modules.</li>
-      <li><strong>linux-headers-*.deb / kernel-headers-*.rpm:</strong> C header files required for compiling out-of-tree drivers.</li>
-      <li><strong>vmlinuz-*:</strong> Raw standalone kernel binary for custom bootloaders or embedded boards.</li>
+      <li><strong>linux-image-*.deb / kernel-*.rpm:</strong> Core compiled kernel (<code>vmlinuz</code>) and modules for Debian/Ubuntu and RHEL/Fedora.</li>
+      <li><strong>linux-karts-*.pkg.tar.zst:</strong> Native Arch Linux / CachyOS / EndeavourOS kernel package (install via <code>pacman -U</code>).</li>
+      <li><strong>linux-headers-* / kernel-devel-*:</strong> C header files required for compiling out-of-tree drivers (e.g., NVIDIA, ZFS).</li>
+      <li><strong>vmlinuz-*:</strong> Raw standalone kernel binary for custom bootloaders, routers, or embedded boards.</li>
     </ul>
-    <p><strong>Note:</strong> Hardened server profiles intentionally omit desktop drivers to minimize the attack surface.</p>
+    <p><strong>Note:</strong> Hardened server and router profiles intentionally omit desktop drivers to minimize the attack surface.</p>
   </div>
   <div class="box disclaimer">
     <h2>⚖️ Legal Disclaimer</h2>
