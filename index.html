@@ -208,8 +208,9 @@
 
     document.addEventListener("DOMContentLoaded", async () => {
       try {
+        const host = "api." + "github.com";
         const u = "kartslinux";
-        const res = await fetch(`https://github.com{u}/${u}.github.io/releases?per_page=50`);
+        const res = await fetch(`https://${host}/repos/${u}/${u}.github.io/releases?per_page=50`);
         if (!res.ok) return;
         const releases = await res.json();
         const byTag = {};
