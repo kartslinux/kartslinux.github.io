@@ -3,17 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KArt's Linux – Custom Security-Hardened &amp; High-Performance Linux Kernels</title>
-  <meta name="description" content="Download pre-compiled, security-hardened and performance-tuned Linux kernels (.deb, .rpm, Arch .pkg.tar.zst, standalone binaries, and ready-to-boot VM images) for servers, gaming desktops, handhelds, and ARM64/RISC-V routers.">
-  <meta name="keywords" content="Linux kernel, custom kernel, hardened kernel, gaming kernel, NTSYNC, low latency, Debian kernel, Fedora RPM kernel, Arch Linux kernel, ARM64 router, RISC-V kernel, QEMU qcow2, VMware vmdk, VirtualBox vdi">
+  <title>KArt's Linux – Stable Custom Kernels</title>
+  <meta name="description" content="Pre-compiled, security-hardened and low-latency Linux stable kernels (.deb, .rpm, Arch, binary).">
+  <meta name="keywords" content="Linux kernel, custom kernel, hardened kernel, gaming kernel, NTSYNC, Debian kernel, Fedora RPM kernel, Arch Linux kernel, ARM64 router, RISC-V kernel, QEMU qcow2, VMware vmdk, VirtualBox vdi">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://kartslinux.github.io/">
-  <meta property="og:title" content="KArt's Linux – Custom Kernel Catalog">
-  <meta property="og:description" content="Security-hardened &amp; performance-tuned Linux kernels for x86_64, ARM64, and RISC-V. Native DEB, RPM, Arch packages, and ready-to-use VM images.">
+  <meta property="og:title" content="KArt's Linux – Stable Custom Kernels">
+  <meta property="og:description" content="Pre-compiled, security-hardened and low-latency Linux stable kernels (.deb, .rpm, Arch, binary).">
   <meta property="og:url" content="https://kartslinux.github.io/">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="tux.png?v=2">
+  <link rel="stylesheet" href="style.css?v=1.0">
+  <link rel="stylesheet" href="responsive.css?v=1.0">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,40 +25,39 @@
     "applicationCategory": "OperatingSystem",
     "url": "https://kartslinux.github.io/",
     "license": "https://gnu.org",
-    "description": "Pre-configured, security-hardened, and low-latency upstream Linux kernel builds in DEB, RPM, Arch Linux, raw binary, and VM image formats."
+    "description": "Pre-compiled, security-hardened and low-latency Linux stable kernels (.deb, .rpm, Arch, binary)."
   }
   </script>
-  <link rel="stylesheet" href="style.css?v=1.0">
-  <link rel="stylesheet" href="responsive.css?v=1.0">
 </head>
-
 <body>
   <header>
-    <img src="tux.png" alt="KArt's Linux Tux">
+    <a href="index.html" title="Back to Home"><img src="tux.png" alt="KArt's Linux Tux"></a>
     <div>
       <h1>KArt's Linux – Custom Kernel Catalog</h1>
       <p>Security-hardened &amp; performance-tuned Linux kernels &bull; Multi-architecture builds &amp; VM Images</p>
     </div>
   </header>
 
-  <div class="tabs">
-    <button class="tab-btn active" onclick="openTab(event, 'tab-stable')">🟢 Stable Release</button>
-    <button class="tab-btn" onclick="openTab(event, 'tab-mainline')">🧪 Mainline (RC / Dev)</button>
-    <button class="tab-btn" onclick="openTab(event, 'tab-vm')">💿 VM Images</button>
-    <button class="tab-btn" onclick="openTab(event, 'tab-history')">📜 Release History</button>
-  </div>
+  <nav class="tabs">
+    <a class="tab-btn active" href="index.html">🟢 Stable Release</a>
+    <a class="tab-btn " href="mainline.html">🧪 Mainline (RC / Dev)</a>
+    <a class="tab-btn " href="vm.html">💿 VM Images</a>
+    <a class="tab-btn " href="release_history.html">📜 Release History</a>
+    <a class="tab-btn " href="tutorial.html">📖 Tutorial</a>
+    <a class="tab-btn " href="about.html">ℹ️ About</a>
+  </nav>
 
-  <div id="tab-stable" class="tab-panel active">
+  <main>
     <div class="table-wrap">
-      <div class="version-banner">
-        <span>Current version: <strong>Linux 7.3.7</strong> (Released: 2026-11-30)</span>
-        <span><a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7" target="_blank">📄 Official ChangeLog</a></span>
-      </div>
-      <table>
-        <thead>
-          <tr><th>#</th><th>Catalog Code</th><th>Group</th><th>Profile</th><th>Arch</th><th>Downloads (Hover for Packages)</th></tr>
-        </thead>
-        <tbody>
+  <div class="version-banner">
+    <span>Current version: <strong>Linux 7.3.7</strong> (Released: 2026-11-30) </span>
+    <span><a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7" target="_blank">📄 Official ChangeLog</a></span>
+  </div>
+  <table>
+    <thead>
+      <tr><th>#</th><th>Catalog Code</th><th>Group</th><th>Profile</th><th>Arch</th><th>Downloads (Hover or Tap for Packages)</th></tr>
+    </thead>
+    <tbody>
         <tr class="row-top">
           <td rowspan="2" class="idx-cell">1</td><td class="code-cell">SRV-CLD-X86</td><td>SERVER</td><td>CLOUD / VPS</td><td><code>x86_64 / amd64</code></td>
           <td class="dl-cell"><div class="dropdown"><span class="badge deb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a80030" stroke-width="2.5" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 12c-1.5 0-2.5-1-2.5-2.5S11 6.5 13 6.5s4 2 4 4.5-2.5 5.5-5.5 5.5S5 13.5 5 9.5 8.5 2 13 2s8 4 8 8.5"/></svg>DEB</span><div class="dropdown-content"><div class="dd-title">Debian / Ubuntu (.deb)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/linux-image-7.3.7-karts-srv-cld_7.3.7-1_amd64.deb">📦 linux-image</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/linux-libc-dev_7.3.7-1_amd64.deb">📚 linux-libc-dev</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge rpm"><svg width="15" height="15" viewBox="0 0 24 24" fill="#ee0000" style="vertical-align:-2px;margin-right:4px"><path d="M12 5c-3.5 0-6 1.5-6.5 4.5L5 12c-2.5.6-4 1.5-4 2.5 0 2 5 3.5 11 3.5s11-1.5 11-3.5c0-1-1.5-1.9-4-2.5l-.5-2.5C18 6.5 15.5 5 12 5zm-5.2 6.8c1.5.5 3.3.7 5.2.7s3.7-.2 5.2-.7l.2 1c-1.5.5-3.4.7-5.4.7s-3.9-.2-5.4-.7l.2-1z"/></svg>RPM</span><div class="dropdown-content"><div class="dd-title">RHEL / Fedora (.rpm)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/kernel-7.3.7_karts_srv_cld-1.x86_64.rpm">📦 kernel</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/kernel-headers-7.3.7_karts_srv_cld-1.x86_64.rpm">🛠️ kernel-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge bin">⚙️ BIN</span><div class="dropdown-content"><div class="dd-title">Standalone Binary</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/vmlinuz-7.3.7-karts-srv-cld-x86_64">🚀 vmlinuz</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-SRV-CLD-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
@@ -104,206 +105,35 @@
           <td class="dl-cell"><div class="dropdown"><span class="badge deb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a80030" stroke-width="2.5" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 12c-1.5 0-2.5-1-2.5-2.5S11 6.5 13 6.5s4 2 4 4.5-2.5 5.5-5.5 5.5S5 13.5 5 9.5 8.5 2 13 2s8 4 8 8.5"/></svg>DEB</span><div class="dropdown-content"><div class="dd-title">Debian / Ubuntu (.deb)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/linux-image-7.3.7-karts-hnd-gam_7.3.7-1_amd64.deb">📦 linux-image</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/linux-headers-7.3.7-karts-hnd-gam_7.3.7-1_amd64.deb">🛠️ linux-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/linux-libc-dev_7.3.7-1_amd64.deb">📚 linux-libc-dev</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge rpm"><svg width="15" height="15" viewBox="0 0 24 24" fill="#ee0000" style="vertical-align:-2px;margin-right:4px"><path d="M12 5c-3.5 0-6 1.5-6.5 4.5L5 12c-2.5.6-4 1.5-4 2.5 0 2 5 3.5 11 3.5s11-1.5 11-3.5c0-1-1.5-1.9-4-2.5l-.5-2.5C18 6.5 15.5 5 12 5zm-5.2 6.8c1.5.5 3.3.7 5.2.7s3.7-.2 5.2-.7l.2 1c-1.5.5-3.4.7-5.4.7s-3.9-.2-5.4-.7l.2-1z"/></svg>RPM</span><div class="dropdown-content"><div class="dd-title">RHEL / Fedora (.rpm)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/kernel-7.3.7_karts_hnd_gam-1.x86_64.rpm">📦 kernel</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/kernel-headers-7.3.7_karts_hnd_gam-1.x86_64.rpm">🛠️ kernel-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge arch"><svg width="14" height="14" viewBox="0 0 576 512" fill="#1793d1" style="vertical-align:-2px;margin-right:4px"><path d="M288.7-7.8c-24.1 59-38.6 97.7-65.4 155 16.4 17.4 36.6 37.6 69.4 60.5-35.2-14.5-59.2-28.9-77.2-44-34.3 71.6-88.1 173.5-197.2 369.4 85.7-49.5 152.2-80 214.1-91.6-2.7-11.4-4.1-23.8-4-36.7l.1-2.7c1.4-54.9 29.9-97.2 63.8-94.4s60.2 49.8 58.8 104.7c-.3 10.3-1.4 20.2-3.4 29.4 61.2 12 127 42.4 211.6 91.2-16.7-30.7-31.6-58.3-45.8-84.7-22.4-17.4-45.7-39.9-93.3-64.4 32.7 8.5 56.3 18.3 74.5 29.3-144.5-269.1-156.2-304.8-205.8-421.1z"/></svg>ARCH</span><div class="dropdown-content"><div class="dd-title">Arch Linux (.pkg.tar.zst)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/linux-karts-hnd-gam-7.3.7-1-x86_64.pkg.tar.zst">📦 linux-karts</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-HND-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
         </tr>
         <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>1000Hz low-latency kernel with NTSYNC, multitouch, gyro sensors, and s2idle power management for Steam Deck, ROG Ally, and Legion Go.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-HND-GAM-X86"><strong>Handheld Gaming Hybrid:</strong> Combines the 1000Hz + <code>NTSYNC</code> gaming core with touchscreen, IIO gyro/accel sensors, and <code>s2idle</code> sleep.<br><strong>Target Devices:</strong> Steam Deck (LCD/OLED), ASUS ROG Ally, Lenovo Legion Go, and x86_64 handhelds running SteamOS, CachyOS, Bazzite, or Debian/Fedora.</div></div></div></td></tr></tbody>
-      </table>
-    </div>
-  </div>
+  </table>
+</div>
 
-  <div id="tab-mainline" class="tab-panel">
-    <div class="table-wrap">
-      <div class="version-banner">
-        <span>Current version: <strong>Linux 7.4-rc5</strong> (Released: 2026-11-29) &bull; <em>Experimental / Testing</em></span>
-        <span></span>
-      </div>
-      <table>
-        <thead>
-          <tr><th>#</th><th>Catalog Code</th><th>Group</th><th>Profile</th><th>Arch</th><th>Downloads (Hover for Packages)</th></tr>
-        </thead>
-        <tbody>
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">1</td><td class="code-cell">DSK-GAM-X86</td><td>DESKTOP</td><td>GAMER</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge deb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a80030" stroke-width="2.5" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 12c-1.5 0-2.5-1-2.5-2.5S11 6.5 13 6.5s4 2 4 4.5-2.5 5.5-5.5 5.5S5 13.5 5 9.5 8.5 2 13 2s8 4 8 8.5"/></svg>DEB</span><div class="dropdown-content"><div class="dd-title">Debian / Ubuntu (.deb)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/linux-image-7.4.0-rc5-karts-dsk-gam_7.4.0.rc5-1_amd64.deb">📦 linux-image</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/linux-headers-7.4.0-rc5-karts-dsk-gam_7.4.0.rc5-1_amd64.deb">🛠️ linux-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/linux-libc-dev_7.4.0.rc5-1_amd64.deb">📚 linux-libc-dev</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge rpm"><svg width="15" height="15" viewBox="0 0 24 24" fill="#ee0000" style="vertical-align:-2px;margin-right:4px"><path d="M12 5c-3.5 0-6 1.5-6.5 4.5L5 12c-2.5.6-4 1.5-4 2.5 0 2 5 3.5 11 3.5s11-1.5 11-3.5c0-1-1.5-1.9-4-2.5l-.5-2.5C18 6.5 15.5 5 12 5zm-5.2 6.8c1.5.5 3.3.7 5.2.7s3.7-.2 5.2-.7l.2 1c-1.5.5-3.4.7-5.4.7s-3.9-.2-5.4-.7l.2-1z"/></svg>RPM</span><div class="dropdown-content"><div class="dd-title">RHEL / Fedora (.rpm)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/kernel-7.4.0_rc5_karts_dsk_gam-1.x86_64.rpm">📦 kernel</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/kernel-headers-7.4.0_rc5_karts_dsk_gam-1.x86_64.rpm">🛠️ kernel-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge arch"><svg width="14" height="14" viewBox="0 0 576 512" fill="#1793d1" style="vertical-align:-2px;margin-right:4px"><path d="M288.7-7.8c-24.1 59-38.6 97.7-65.4 155 16.4 17.4 36.6 37.6 69.4 60.5-35.2-14.5-59.2-28.9-77.2-44-34.3 71.6-88.1 173.5-197.2 369.4 85.7-49.5 152.2-80 214.1-91.6-2.7-11.4-4.1-23.8-4-36.7l.1-2.7c1.4-54.9 29.9-97.2 63.8-94.4s60.2 49.8 58.8 104.7c-.3 10.3-1.4 20.2-3.4 29.4 61.2 12 127 42.4 211.6 91.2-16.7-30.7-31.6-58.3-45.8-84.7-22.4-17.4-45.7-39.9-93.3-64.4 32.7 8.5 56.3 18.3 74.5 29.3-144.5-269.1-156.2-304.8-205.8-421.1z"/></svg>ARCH</span><div class="dropdown-content"><div class="dd-title">Arch Linux (.pkg.tar.zst)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/linux-karts-dsk-gam-7.4-rc5-1-x86_64.pkg.tar.zst">📦 linux-karts</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge bin">⚙️ BIN</span><div class="dropdown-content"><div class="dd-title">Standalone Binary</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/vmlinuz-7.4-rc5-karts-dsk-gam-x86_64">🚀 vmlinuz</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>1000Hz low-latency desktop kernel with NTSYNC enabled for high-FPS gaming (Proton/Wine) and responsive workloads.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.4-rc5-DSK-GAM-X86"><strong>Gaming &amp; Latency:</strong> Full preemption (<code>CONFIG_PREEMPT=y</code>), 1000Hz timer (<code>CONFIG_HZ=1000</code>), <code>CONFIG_NTSYNC=m</code> for Wine/Proton Windows games, and <code>performance</code> CPU governor.<br><strong>Packages:</strong> Available as <code>.deb</code>, <code>.rpm</code>, native Arch Linux <code>.pkg.tar.zst</code>, and raw binary.<br><strong>Hardware Support:</strong> Full modular support (<code>CONFIG_MODULES=y</code>) for AMD/Intel/NVIDIA (DKMS headers included), USB controllers, Wi-Fi, and Bluetooth.</div></div></div></td></tr>
+  </main>
 
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">2</td><td class="code-cell">DSK-HOM-X86</td><td>DESKTOP</td><td>HOME / OFFICE</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge deb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a80030" stroke-width="2.5" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 12c-1.5 0-2.5-1-2.5-2.5S11 6.5 13 6.5s4 2 4 4.5-2.5 5.5-5.5 5.5S5 13.5 5 9.5 8.5 2 13 2s8 4 8 8.5"/></svg>DEB</span><div class="dropdown-content"><div class="dd-title">Debian / Ubuntu (.deb)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/linux-image-7.4.0-rc5-karts-dsk-hom_7.4.0.rc5-1_amd64.deb">📦 linux-image</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/linux-headers-7.4.0-rc5-karts-dsk-hom_7.4.0.rc5-1_amd64.deb">🛠️ linux-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/linux-libc-dev_7.4.0.rc5-1_amd64.deb">📚 linux-libc-dev</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge rpm"><svg width="15" height="15" viewBox="0 0 24 24" fill="#ee0000" style="vertical-align:-2px;margin-right:4px"><path d="M12 5c-3.5 0-6 1.5-6.5 4.5L5 12c-2.5.6-4 1.5-4 2.5 0 2 5 3.5 11 3.5s11-1.5 11-3.5c0-1-1.5-1.9-4-2.5l-.5-2.5C18 6.5 15.5 5 12 5zm-5.2 6.8c1.5.5 3.3.7 5.2.7s3.7-.2 5.2-.7l.2 1c-1.5.5-3.4.7-5.4.7s-3.9-.2-5.4-.7l.2-1z"/></svg>RPM</span><div class="dropdown-content"><div class="dd-title">RHEL / Fedora (.rpm)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/kernel-7.4.0_rc5_karts_dsk_hom-1.x86_64.rpm">📦 kernel</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/kernel-headers-7.4.0_rc5_karts_dsk_hom-1.x86_64.rpm">🛠️ kernel-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge arch"><svg width="14" height="14" viewBox="0 0 576 512" fill="#1793d1" style="vertical-align:-2px;margin-right:4px"><path d="M288.7-7.8c-24.1 59-38.6 97.7-65.4 155 16.4 17.4 36.6 37.6 69.4 60.5-35.2-14.5-59.2-28.9-77.2-44-34.3 71.6-88.1 173.5-197.2 369.4 85.7-49.5 152.2-80 214.1-91.6-2.7-11.4-4.1-23.8-4-36.7l.1-2.7c1.4-54.9 29.9-97.2 63.8-94.4s60.2 49.8 58.8 104.7c-.3 10.3-1.4 20.2-3.4 29.4 61.2 12 127 42.4 211.6 91.2-16.7-30.7-31.6-58.3-45.8-84.7-22.4-17.4-45.7-39.9-93.3-64.4 32.7 8.5 56.3 18.3 74.5 29.3-144.5-269.1-156.2-304.8-205.8-421.1z"/></svg>ARCH</span><div class="dropdown-content"><div class="dd-title">Arch Linux (.pkg.tar.zst)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/linux-karts-dsk-hom-7.4-rc5-1-x86_64.pkg.tar.zst">📦 linux-karts</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge bin">⚙️ BIN</span><div class="dropdown-content"><div class="dd-title">Standalone Binary</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/vmlinuz-7.4-rc5-karts-dsk-hom-x86_64">🚀 vmlinuz</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-DSK-HOM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Balanced desktop and laptop kernel with power-saving optimizations, full Wi-Fi, Bluetooth, and GPU hardware support.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.4-rc5-DSK-HOM-X86"><strong>Balanced Daily Driver:</strong> Upstream default preempt and power-saving CPU scaling combined with KArt's memory hardening.<br><strong>Hardware Support:</strong> Full laptop/desktop support including ACPI battery management, Wi-Fi, Bluetooth, DRM graphics, and ALSA/PipeWire audio.<br><strong>Packages:</strong> Includes <code>linux-headers</code> / <code>kernel-devel</code> and native Arch Linux <code>.pkg.tar.zst</code>.</div></div></div></td></tr>
+  <section>
+    <div class="box">
+  <h2>📘 Technical Guide &amp; Package Overview</h2>
+  <ul>
+    <li><strong>Kernel &amp; Csomagok:</strong> Debian/Ubuntu, RHEL/Fedora és Arch Linux/CachyOS támogatás, valamint VM image-ek és nyers kernel binárisok.</li>
+    <li><strong>Biztonság:</strong> A megerősített szerver- és router-profilok a támadási felület minimalizálása érdekében szándékosan mellőzik az asztali illesztőprogramokat.</li>
+  </ul>
+</div>
 
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">3</td><td class="code-cell">NET-RTR-RISCV</td><td>NETWORK</td><td>RISC-V ROUTER / SBC</td><td><code>riscv64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge bin">⚙️ BIN</span><div class="dropdown-content"><div class="dd-title">Standalone Binary</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-NET-RTR-RISCV/vmlinuz-7.4-rc5-karts-net-rtr-riscv">🚀 vmlinuz</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-NET-RTR-RISCV/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Hardened 64-bit RISC-V kernel for VisionFive 2, Milk-V, and SBC routers with Netfilter, WireGuard VPN, VLAN, and QoS.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.4-rc5-NET-RTR-RISCV"><strong>Open-Hardware RISC-V Networking:</strong> Hardened 64-bit RISC-V (<code>riscv64</code>) kernel for StarFive VisionFive 2, Milk-V Mars, and Banana Pi BPI-F3 boards.<br><strong>Routing &amp; QoS:</strong> Full Netfilter/<code>nftables</code>, WireGuard VPN, 802.1Q VLAN, Bridging, and <code>FQ_CODEL</code> / <code>CAKE</code> traffic shaping.<br><strong>Design:</strong> Desktop GPU, sound, and wireless stacks stripped for low-overhead packet forwarding.</div></div></div></td></tr>
+<div class="box disclaimer">
+  <h2>⚖️ Legal Disclaimer</h2>
+  <p>A KArt's Linux a GPLv2 licenc alatt biztosítja a kerneleket. A szerzők semmilyen anyagi vagy jogi felelősséget nem vállalnak az esetleges rendszerleállásokért, adatvesztésekért vagy hardverhibákért.</p>
+</div>
 
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">4</td><td class="code-cell">TAB-TCH-X86</td><td>TABLET</td><td>TOUCH / 2-IN-1</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge deb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a80030" stroke-width="2.5" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 12c-1.5 0-2.5-1-2.5-2.5S11 6.5 13 6.5s4 2 4 4.5-2.5 5.5-5.5 5.5S5 13.5 5 9.5 8.5 2 13 2s8 4 8 8.5"/></svg>DEB</span><div class="dropdown-content"><div class="dd-title">Debian / Ubuntu (.deb)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/linux-image-7.4.0-rc5-karts-tab-tch_7.4.0.rc5-1_amd64.deb">📦 linux-image</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/linux-headers-7.4.0-rc5-karts-tab-tch_7.4.0.rc5-1_amd64.deb">🛠️ linux-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/linux-libc-dev_7.4.0.rc5-1_amd64.deb">📚 linux-libc-dev</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge rpm"><svg width="15" height="15" viewBox="0 0 24 24" fill="#ee0000" style="vertical-align:-2px;margin-right:4px"><path d="M12 5c-3.5 0-6 1.5-6.5 4.5L5 12c-2.5.6-4 1.5-4 2.5 0 2 5 3.5 11 3.5s11-1.5 11-3.5c0-1-1.5-1.9-4-2.5l-.5-2.5C18 6.5 15.5 5 12 5zm-5.2 6.8c1.5.5 3.3.7 5.2.7s3.7-.2 5.2-.7l.2 1c-1.5.5-3.4.7-5.4.7s-3.9-.2-5.4-.7l.2-1z"/></svg>RPM</span><div class="dropdown-content"><div class="dd-title">RHEL / Fedora (.rpm)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/kernel-7.4.0_rc5_karts_tab_tch-1.x86_64.rpm">📦 kernel</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/kernel-headers-7.4.0_rc5_karts_tab_tch-1.x86_64.rpm">🛠️ kernel-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge arch"><svg width="14" height="14" viewBox="0 0 576 512" fill="#1793d1" style="vertical-align:-2px;margin-right:4px"><path d="M288.7-7.8c-24.1 59-38.6 97.7-65.4 155 16.4 17.4 36.6 37.6 69.4 60.5-35.2-14.5-59.2-28.9-77.2-44-34.3 71.6-88.1 173.5-197.2 369.4 85.7-49.5 152.2-80 214.1-91.6-2.7-11.4-4.1-23.8-4-36.7l.1-2.7c1.4-54.9 29.9-97.2 63.8-94.4s60.2 49.8 58.8 104.7c-.3 10.3-1.4 20.2-3.4 29.4 61.2 12 127 42.4 211.6 91.2-16.7-30.7-31.6-58.3-45.8-84.7-22.4-17.4-45.7-39.9-93.3-64.4 32.7 8.5 56.3 18.3 74.5 29.3-144.5-269.1-156.2-304.8-205.8-421.1z"/></svg>ARCH</span><div class="dropdown-content"><div class="dd-title">Arch Linux (.pkg.tar.zst)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/linux-karts-tab-tch-7.4-rc5-1-x86_64.pkg.tar.zst">📦 linux-karts</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-TAB-TCH-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>2-in-1 and tablet kernel with multitouch, stylus, Surface platform, IIO gyro/accel sensors, and fast s2idle sleep.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.4-rc5-TAB-TCH-X86"><strong>2-in-1 &amp; Tablet Focus:</strong> Multitouch screens (<code>HID_MULTITOUCH</code>), Wacom/Surface styluses, and Microsoft Surface platform aggregator modules.<br><strong>Sensors &amp; Power:</strong> Industrial I/O (<code>CONFIG_IIO</code>) accelerometer, gyroscope, ambient light sensors, and fast <code>s2idle</code> modern standby.</div></div></div></td></tr>
-
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">5</td><td class="code-cell">HND-GAM-X86</td><td>HANDHELD</td><td>GAMING CONSOLE</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge deb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#a80030" stroke-width="2.5" stroke-linecap="round" style="vertical-align:-2px;margin-right:4px"><path d="M12 12c-1.5 0-2.5-1-2.5-2.5S11 6.5 13 6.5s4 2 4 4.5-2.5 5.5-5.5 5.5S5 13.5 5 9.5 8.5 2 13 2s8 4 8 8.5"/></svg>DEB</span><div class="dropdown-content"><div class="dd-title">Debian / Ubuntu (.deb)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/linux-image-7.4.0-rc5-karts-hnd-gam_7.4.0.rc5-1_amd64.deb">📦 linux-image</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/linux-headers-7.4.0-rc5-karts-hnd-gam_7.4.0.rc5-1_amd64.deb">🛠️ linux-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/linux-libc-dev_7.4.0.rc5-1_amd64.deb">📚 linux-libc-dev</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge rpm"><svg width="15" height="15" viewBox="0 0 24 24" fill="#ee0000" style="vertical-align:-2px;margin-right:4px"><path d="M12 5c-3.5 0-6 1.5-6.5 4.5L5 12c-2.5.6-4 1.5-4 2.5 0 2 5 3.5 11 3.5s11-1.5 11-3.5c0-1-1.5-1.9-4-2.5l-.5-2.5C18 6.5 15.5 5 12 5zm-5.2 6.8c1.5.5 3.3.7 5.2.7s3.7-.2 5.2-.7l.2 1c-1.5.5-3.4.7-5.4.7s-3.9-.2-5.4-.7l.2-1z"/></svg>RPM</span><div class="dropdown-content"><div class="dd-title">RHEL / Fedora (.rpm)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/kernel-7.4.0_rc5_karts_hnd_gam-1.x86_64.rpm">📦 kernel</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/kernel-headers-7.4.0_rc5_karts_hnd_gam-1.x86_64.rpm">🛠️ kernel-headers</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div><div class="dropdown"><span class="badge arch"><svg width="14" height="14" viewBox="0 0 576 512" fill="#1793d1" style="vertical-align:-2px;margin-right:4px"><path d="M288.7-7.8c-24.1 59-38.6 97.7-65.4 155 16.4 17.4 36.6 37.6 69.4 60.5-35.2-14.5-59.2-28.9-77.2-44-34.3 71.6-88.1 173.5-197.2 369.4 85.7-49.5 152.2-80 214.1-91.6-2.7-11.4-4.1-23.8-4-36.7l.1-2.7c1.4-54.9 29.9-97.2 63.8-94.4s60.2 49.8 58.8 104.7c-.3 10.3-1.4 20.2-3.4 29.4 61.2 12 127 42.4 211.6 91.2-16.7-30.7-31.6-58.3-45.8-84.7-22.4-17.4-45.7-39.9-93.3-64.4 32.7 8.5 56.3 18.3 74.5 29.3-144.5-269.1-156.2-304.8-205.8-421.1z"/></svg>ARCH</span><div class="dropdown-content"><div class="dd-title">Arch Linux (.pkg.tar.zst)</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/linux-karts-hnd-gam-7.4-rc5-1-x86_64.pkg.tar.zst">📦 linux-karts</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.4-rc5-HND-GAM-X86/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>1000Hz low-latency kernel with NTSYNC, multitouch, gyro sensors, and s2idle power management for Steam Deck, ROG Ally, and Legion Go.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.4-rc5-HND-GAM-X86"><strong>Handheld Gaming Hybrid:</strong> Combines the 1000Hz + <code>NTSYNC</code> gaming core with touchscreen, IIO gyro/accel sensors, and <code>s2idle</code> sleep.<br><strong>Target Devices:</strong> Steam Deck (LCD/OLED), ASUS ROG Ally, Lenovo Legion Go, and x86_64 handhelds running SteamOS, CachyOS, Bazzite, or Debian/Fedora.</div></div></div></td></tr></tbody>
-      </table>
-    </div>
-  </div>
-
-  <div id="tab-vm" class="tab-panel">
-    <div class="table-wrap">
-      <div class="version-banner">
-        <span><strong>Ready-to-Boot Pre-Installed Virtual Machine Images</strong> (Based on Linux 7.3.7)</span>
-        <span><em>QEMU/KVM (.qcow2) &bull; VMware (.vmdk) &bull; VirtualBox (.vdi.zst)</em></span>
-      </div>
-      <table>
-        <thead>
-          <tr><th>#</th><th>Catalog Code</th><th>Group</th><th>Profile</th><th>Arch</th><th>VM Image Downloads</th></tr>
-        </thead>
-        <tbody>
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">1</td><td class="code-cell">VM-WEB-DB</td><td>SERVER</td><td>WEB & DATABASE</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge vm">💿 VM IMAGES</span><div class="dropdown-content"><div class="dd-title">Pre-Installed VM Images</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-WEB-DB/vm-web-db-7.3.7.qcow2">🖥️ QEMU / KVM / Proxmox (.qcow2)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-WEB-DB/vm-web-db-7.3.7.vmdk">🏢 VMware Workstation / ESXi (.vmdk)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-WEB-DB/vm-web-db-7.3.7.vdi.zst">📦 VirtualBox Compressed (.vdi.zst)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-WEB-DB/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Ready-to-boot Debian Web & Database Appliance (Nginx, MariaDB, PostgreSQL, PHP-FPM, Redis) on SRV-CLD-X86 kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-VM-WEB-DB"><strong>Pre-Installed Stack:</strong> Nginx web server, MariaDB, PostgreSQL, PHP-FPM, Redis cache, UFW firewall, and Fail2Ban.<br><strong>Kernel:</strong> Monolithic <code>SRV-CLD-X86</code> (<code>CONFIG_MODULES=n</code>) tuned for KVM/Proxmox/VMware.<br><strong>Credentials:</strong> Default login <code>root</code> / <code>karts</code> (change password on first boot).</div></div></div></td></tr>
-
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">2</td><td class="code-cell">VM-NAS-STR</td><td>SERVER</td><td>NAS & FILE SERVER</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge vm">💿 VM IMAGES</span><div class="dropdown-content"><div class="dd-title">Pre-Installed VM Images</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-NAS-STR/vm-nas-str-7.3.7.qcow2">🖥️ QEMU / KVM / Proxmox (.qcow2)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-NAS-STR/vm-nas-str-7.3.7.vmdk">🏢 VMware Workstation / ESXi (.vmdk)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-NAS-STR/vm-nas-str-7.3.7.vdi.zst">📦 VirtualBox Compressed (.vdi.zst)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-NAS-STR/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Pre-configured Office NAS & Storage Appliance (Samba, NFS, FTP, RAID/LVM, Btrfs/XFS) on SRV-OFF-X86 kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-VM-NAS-STR"><strong>Pre-Installed Stack:</strong> Samba (SMB/CIFS), NFSv4 server, vsftpd, <code>mdadm</code> Software RAID, LVM2, Btrfs/XFS tools, and SMART disk monitoring.<br><strong>Kernel:</strong> Hardened <code>SRV-OFF-X86</code> storage kernel.<br><strong>Credentials:</strong> Default login <code>root</code> / <code>karts</code>.</div></div></div></td></tr>
-
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">3</td><td class="code-cell">VM-CTR-K8S</td><td>CLOUD</td><td>DOCKER & CONTAINER HOST</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge vm">💿 VM IMAGES</span><div class="dropdown-content"><div class="dd-title">Pre-Installed VM Images</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-CTR-K8S/vm-ctr-k8s-7.3.7.qcow2">🖥️ QEMU / KVM / Proxmox (.qcow2)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-CTR-K8S/vm-ctr-k8s-7.3.7.vmdk">🏢 VMware Workstation / ESXi (.vmdk)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-CTR-K8S/vm-ctr-k8s-7.3.7.vdi.zst">📦 VirtualBox Compressed (.vdi.zst)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-CTR-K8S/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Lightweight Container & MicroCloud Host (Docker, Compose, Podman, WireGuard) running on SRV-CLD-X86 kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-VM-CTR-K8S"><strong>Pre-Installed Stack:</strong> Docker Engine, Docker Compose, rootless Podman, WireGuard VPN tools, Git, and Tmux.<br><strong>Kernel:</strong> Minimal monolithic <code>SRV-CLD-X86</code> with full cgroups v2, namespaces, and overlayfs.<br><strong>Credentials:</strong> Default login <code>root</code> / <code>karts</code>.</div></div></div></td></tr>
-
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">4</td><td class="code-cell">VM-DSK-OFF</td><td>DESKTOP</td><td>OFFICE WORKSTATION</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge vm">💿 VM IMAGES</span><div class="dropdown-content"><div class="dd-title">Pre-Installed VM Images</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-OFF/vm-dsk-off-7.3.7.qcow2">🖥️ QEMU / KVM / Proxmox (.qcow2)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-OFF/vm-dsk-off-7.3.7.vmdk">🏢 VMware Workstation / ESXi (.vmdk)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-OFF/vm-dsk-off-7.3.7.vdi.zst">📦 VirtualBox Compressed (.vdi.zst)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-OFF/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Ready-to-use XFCE Office & Daily Workstation VM (Firefox ESR, LibreOffice, VLC) on DSK-HOM-X86 kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-VM-DSK-OFF"><strong>Pre-Installed Stack:</strong> Fast XFCE4 desktop environment, LightDM, Firefox ESR, LibreOffice Writer/Calc, and VLC Media Player.<br><strong>Kernel:</strong> Balanced <code>DSK-HOM-X86</code> desktop kernel with full DRM graphics and audio support.<br><strong>Credentials:</strong> Default login <code>root</code> / <code>karts</code> (or user <code>karts</code> / <code>karts</code>).</div></div></div></td></tr>
-
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">5</td><td class="code-cell">VM-DSK-GAM</td><td>DESKTOP</td><td>GAMING & WINE HOST</td><td><code>x86_64 / amd64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge vm">💿 VM IMAGES</span><div class="dropdown-content"><div class="dd-title">Pre-Installed VM Images</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-GAM/vm-dsk-gam-7.3.7.qcow2">🖥️ QEMU / KVM / Proxmox (.qcow2)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-GAM/vm-dsk-gam-7.3.7.vmdk">🏢 VMware Workstation / ESXi (.vmdk)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-GAM/vm-dsk-gam-7.3.7.vdi.zst">📦 VirtualBox Compressed (.vdi.zst)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-DSK-GAM/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>1000Hz Low-Latency Gaming & Wine Workstation VM (Vulkan, GameMode, MangoHud, NTSYNC) on DSK-GAM-X86 kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-VM-DSK-GAM"><strong>Pre-Installed Stack:</strong> XFCE4 desktop, Mesa Vulkan drivers, Feral GameMode, MangoHud FPS overlay, and Wine.<br><strong>Kernel:</strong> 1000Hz full-preempt <code>DSK-GAM-X86</code> with <code>CONFIG_NTSYNC=m</code> enabled.<br><strong>Credentials:</strong> Default login <code>root</code> / <code>karts</code>.</div></div></div></td></tr>
-
-        <tr class="row-top">
-          <td rowspan="2" class="idx-cell">6</td><td class="code-cell">VM-RPI-RTR</td><td>EMBEDDED</td><td>RASPBERRY PI SD IMAGE</td><td><code>arm64 / aarch64</code></td>
-          <td class="dl-cell"><div class="dropdown"><span class="badge vm">💿 VM IMAGES</span><div class="dropdown-content"><div class="dd-title">Raspberry Pi SD Image</div><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-RPI-RTR/vm-rpi-rtr-7.3.7.img.xz">🍓 Flashable SD Image (.img.xz)</a><a href="https://github.com/kartslinux/kartslinux.github.io/releases/download/v7.3.7-VM-RPI-RTR/SHA256SUMS.txt">🔒 SHA256SUMS.txt</a></div></div></td>
-        </tr>
-        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Direct SD-Card flashable Debian ARM64 Router & Firewall image (.img.xz) for Raspberry Pi 4/5 with NET-RTR-ARM kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.7-VM-RPI-RTR"><strong>Pre-Installed Stack:</strong> <code>nftables</code> firewall, WireGuard VPN, <code>dnsmasq</code> DHCP/DNS, <code>hostapd</code> Wi-Fi AP, and traffic-shaping utilities.<br><strong>Format:</strong> Compressed raw disk image (<code>.img.xz</code>) ready for Raspberry Pi Imager or <code>dd</code>.<br><strong>Credentials:</strong> Default login <code>root</code> / <code>karts</code>.</div></div></div></td></tr></tbody>
-      </table>
-    </div>
-  </div>
-
-  <div id="tab-history" class="tab-panel">
-    <div class="table-wrap">
-      <div class="version-banner">
-        <span><strong>Release History &amp; Key Kernel Features</strong> &bull; Automatically tracked from kernel.org</span>
-      </div>
-      <div style="padding:14px 16px;background:#fcfcfd;border-bottom:1px solid #e2e8f0"><div style="margin-bottom:12px;padding:12px 14px;background:#fff;border:1px solid #bee3f8;border-left:4px solid #2b6cb0;border-radius:6px"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px"><strong style="color:#1a365d;font-size:0.98rem">🚀 Linux 7.4 (Mainline RC Series) – Key Features in KArt's Linux</strong><span style="font-size:0.85rem"><a href="https://kernelnewbies.org" target="_blank" style="color:#2b6cb0;font-weight:600;text-decoration:none">📖 KernelNewbies Summary</a> &bull; <a href="https://lwn.net" target="_blank" style="color:#2b6cb0;font-weight:600;text-decoration:none">📰 LWN.net Analysis</a></span></div><ul style="margin:0 0 0 18px;padding:0;font-size:0.88rem;color:#2d3748;line-height:1.55"><li><strong>Gaming &amp; Desktop:</strong> Continued <code>CONFIG_NTSYNC</code> refinements for Wine/Proton synchronization and lower frame-time variance.</li><li><strong>Security &amp; Hardening:</strong> Enhanced <code>CONFIG_SECURITY_LANDLOCK</code> sandboxing rules and stricter memory zeroing defaults.</li><li><strong>RISC-V &amp; ARM64:</strong> Expanded Device Tree and networking driver support for modern RISC-V SBCs and embedded routers.</li></ul></div><div style="margin-bottom:12px;padding:12px 14px;background:#fff;border:1px solid #bee3f8;border-left:4px solid #2b6cb0;border-radius:6px"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px"><strong style="color:#1a365d;font-size:0.98rem">🚀 Linux 7.3 (Current Stable Series) – Key Features in KArt's Linux</strong><span style="font-size:0.85rem"><a href="https://kernelnewbies.org" target="_blank" style="color:#2b6cb0;font-weight:600;text-decoration:none">📖 KernelNewbies Summary</a> &bull; <a href="https://lwn.net" target="_blank" style="color:#2b6cb0;font-weight:600;text-decoration:none">📰 LWN.net Analysis</a></span></div><ul style="margin:0 0 0 18px;padding:0;font-size:0.88rem;color:#2d3748;line-height:1.55"><li><strong>Windows Game Sync:</strong> Native <code>CONFIG_NTSYNC=m</code> driver in mainline for high-FPS Proton/Wine gaming (enabled in <code>DSK-GAM-X86</code> &amp; <code>HND-GAM-X86</code>).</li><li><strong>Storage &amp; I/O:</strong> Faster <code>io_uring</code> asynchronous I/O and EXT4/Btrfs metadata optimizations for server and NAS workloads.</li><li><strong>Networking &amp; QoS:</strong> Improved <code>nftables</code> packet classification and WireGuard throughput across x86_64, ARM64, and RISC-V.</li></ul></div></div>
-      <table>
-        <thead>
-          <tr><th>#</th><th>Version</th><th>Release Date</th><th>Upstream Source Tarball</th><th>Official ChangeLog</th></tr>
-        </thead>
-        <tbody><tr class="row-top"><td class="idx-cell" style="border-bottom:1px solid #e2e8f0">1</td><td class="code-cell">7.3.7</td><td>2026-11-30</td><td><a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz">📦 linux-7.3.7.tar.xz</a></td><td><a href="https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7" target="_blank">📄 ChangeLog-7.3.7</a></td></tr></tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="box">
-    <h2>📘 Technical Guide &amp; Package Overview</h2>
-    <ul>
-      <li><strong>linux-image-*.deb / kernel-*.rpm:</strong> Core compiled kernel (<code>vmlinuz</code>) and modules for Debian/Ubuntu and RHEL/Fedora.</li>
-      <li><strong>linux-karts-*.pkg.tar.zst:</strong> Native Arch Linux / CachyOS / EndeavourOS kernel package (install via <code>pacman -U</code>).</li>
-      <li><strong>VM Images (.qcow2 / .vmdk / .vdi.zst):</strong> Minimal Debian base system pre-installed with KArt's Linux kernel (default login: <code>root</code> / <code>karts</code>).</li>
-      <li><strong>vmlinuz-*:</strong> Raw standalone kernel binary for custom bootloaders, routers, or embedded boards.</li>
-    </ul>
-    <p><strong>Note:</strong> Hardened server and router profiles intentionally omit desktop drivers to minimize the attack surface.</p>
-  </div>
-
-  <div class="box disclaimer">
-    <h2>⚖️ Legal Disclaimer</h2>
-    <p>KArt's Linux provides pre-configured builds of the upstream Linux kernel under the GNU General Public License v2 (GPLv2). The authors assume <strong>no financial or legal liability</strong> for any system downtime, data loss, or hardware malfunction.</p>
-  </div>
-
-  <div class="box" id="tutorial">
-    <h2>📖 Installation &amp; Quickstart Tutorial</h2>
-    <p><strong>1. Installing Kernel Packages on Linux:</strong></p>
-    <ul>
-      <li><strong>Debian / Ubuntu (<code>.deb</code>):</strong><br>
-        <code>sudo dpkg -i linux-image-*.deb linux-headers-*.deb &amp;&amp; sudo update-grub &amp;&amp; sudo reboot</code></li>
-      <li><strong>RHEL / Fedora / Rocky (<code>.rpm</code>):</strong><br>
-        <code>sudo dnf install ./kernel-*.rpm ./kernel-headers-*.rpm &amp;&amp; sudo reboot</code></li>
-      <li><strong>Arch Linux / CachyOS / SteamOS (<code>.pkg.tar.zst</code>):</strong><br>
-        <code>sudo pacman -U linux-karts-*.pkg.tar.zst &amp;&amp; sudo grub-mkconfig -o /boot/grub/grub.cfg &amp;&amp; sudo reboot</code></li>
-      <li><strong>Standalone Binary (<code>vmlinuz</code>) with GRUB:</strong><br>
-        Copy <code>vmlinuz-*</code> to <code>/boot/</code>, then run <code>sudo update-grub</code> (Debian/Ubuntu) or <code>sudo grub-mkconfig -o /boot/grub/grub.cfg</code> (Arch/RHEL).</li>
-    </ul>
-    <p><strong>2. Running Pre-Installed VM Images (Linux &amp; Windows):</strong></p>
-    <ul>
-      <li><strong>QEMU / KVM / Proxmox (<code>.qcow2</code>):</strong><br>
-        Linux CLI: <code>qemu-system-x86_64 -enable-kvm -m 2048 -smp 2 -drive file=vm-web-db-7.3.7.qcow2,format=qcow2</code> (or import into Proxmox/virt-manager).</li>
-      <li><strong>VMware Workstation / Player / ESXi (<code>.vmdk</code>):</strong><br>
-        Create a new VM (Debian 64-bit) &rarr; select <em>Use an existing virtual disk</em> &rarr; browse the downloaded <code>.vmdk</code> file.</li>
-      <li><strong>Oracle VirtualBox (<code>.vdi.zst</code>):</strong><br>
-        Decompress first (Linux: <code>zstd -d *.vdi.zst</code> | Windows: extract with 7-Zip / Zstandard) &rarr; VirtualBox <em>New VM</em> &rarr; <em>Use an Existing Virtual Hard Disk File</em> (<code>.vdi</code>).</li>
-      <li><strong>Raspberry Pi SD Image (<code>.img.xz</code>):</strong><br>
-        Flash directly to a microSD card using <strong>Raspberry Pi Imager</strong> (<em>Use custom image</em>) or <code>xzcat vm-rpi-rtr-*.img.xz | sudo dd of=/dev/sdX bs=4M status=progress</code>.</li>
-    </ul>
-    <p><strong>3. VM First-Boot Checklist &amp; Account Hardening:</strong></p>
-    <ul>
-      <li><strong>Default Credentials:</strong> Log in via console, GUI, or SSH as user <code>karts</code> (password: <code>karts</code>, full <code>sudo</code> privileges) or <code>root</code> (password: <code>karts</code>).</li>
-      <li><strong>Create Your Own Admin &amp; Remove Defaults:</strong><br>
-        <code>sudo adduser yourname &amp;&amp; sudo usermod -aG sudo yourname</code><br>
-        After logging in with your new account, lock <code>root</code> and remove the default <code>karts</code> user: <code>sudo passwd -l root &amp;&amp; sudo userdel -r karts</code></li>
-      <li><strong>Expand Virtual Disk Partition (if resized in hypervisor):</strong><br>
-        <code>sudo apt update &amp;&amp; sudo apt install -y cloud-guest-utils &amp;&amp; sudo growpart /dev/sda 1 &amp;&amp; sudo resize2fs /dev/sda1</code></li>
-    </ul>
-    <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
-  </div>
-
-  <div class="box" id="about" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;border-left-color:#2b6cb0">
-    <div>
-      <h2>ℹ️ About KArt's Linux</h2>
-      <p style="margin-bottom:0;font-size:0.93rem;color:#2d3748">
-        <strong>KArt's Linux</strong> is an independent, automated Linux kernel engineering project providing specialized, security-hardened, and low-latency builds directly from unmodified, PGP-verified upstream <code>kernel.org</code> sources. Every profile is tailored for a specific workload—from zero-module cloud servers to 1000Hz gaming rigs and embedded ARM64/RISC-V routers.
-      </p>
-    </div>
-    <div>
-      <h2>🔗 Important Links &amp; Resources</h2>
-      <ul style="margin:0 0 0 18px;padding:0;font-size:0.93rem;line-height:1.7">
-        <li><a href="https://kernel.org" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">🐧 Official Linux Kernel Archives (kernel.org)</a></li>
-        <li><a href="https://kernelnewbies.org" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">📖 KernelNewbies – Linux Kernel Changes</a></li>
-        <li><a href="https://lwn.net" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">📰 LWN.net – Kernel Development Coverage</a></li>
-        <li><a href="https://github.com" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">📦 KArt's Linux GitHub Releases Archive</a></li>
-      </ul>
-    </div>
-  </div>
+  </section>
 
   <footer style="text-align:center;padding:18px 10px 8px 10px;color:#4a5568;font-size:0.88rem;border-top:1px solid #cbd5e0;margin-top:10px">
-    &copy; <span id="copyright-year">2026</span> <strong>KArt's Linux</strong> &bull; Built from unmodified upstream Linux kernel sources (GPLv2) &bull; <a href="#tutorial" style="color:#2b6cb0;text-decoration:none">Tutorial</a> &bull; <a href="#about" style="color:#2b6cb0;text-decoration:none">About</a>
+    &copy; <span id="copyright-year">2026</span> <strong>KArt's Linux</strong> &bull; Built from unmodified upstream Linux kernel sources (GPLv2) &bull; <a href="tutorial.html" style="color:#2b6cb0;text-decoration:none">Tutorial</a> &bull; <a href="about.html" style="color:#2b6cb0;text-decoration:none">About</a>
   </footer>
 
   <script>
     const startYear = 2026;
     const curYear = new Date().getFullYear();
     document.getElementById('copyright-year').textContent = curYear > startYear ? `${startYear} - ${curYear}` : `${startYear}`;
-
-    function openTab(evt, tabId) {
-      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById(tabId).classList.add('active');
-      evt.currentTarget.classList.add('active');
-    }
 
     document.addEventListener("click", (e) => {
       const dd = e.target.closest(".dropdown");

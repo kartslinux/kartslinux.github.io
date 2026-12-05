@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KArt's Linux – About & Resources</title>
+  <meta name="description" content="Learn about KArt's Linux automated PGP-verified kernel engineering pipeline and upstream resources.">
+  <meta name="keywords" content="Linux kernel, custom kernel, hardened kernel, gaming kernel, NTSYNC, Debian kernel, Fedora RPM kernel, Arch Linux kernel, ARM64 router, RISC-V kernel, QEMU qcow2, VMware vmdk, VirtualBox vdi">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kartslinux.github.io/about.html">
+  <meta property="og:title" content="KArt's Linux – About & Resources">
+  <meta property="og:description" content="Learn about KArt's Linux automated PGP-verified kernel engineering pipeline and upstream resources.">
+  <meta property="og:url" content="https://kartslinux.github.io/about.html">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" href="tux.png?v=2">
+  <link rel="stylesheet" href="style.css?v=1.0">
+  <link rel="stylesheet" href="responsive.css?v=1.0">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "KArt's Linux Custom Kernel Catalog",
+    "operatingSystem": "Linux (x86_64, ARM64, RISC-V)",
+    "applicationCategory": "OperatingSystem",
+    "url": "https://kartslinux.github.io/about.html",
+    "license": "https://gnu.org",
+    "description": "Learn about KArt's Linux automated PGP-verified kernel engineering pipeline and upstream resources."
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <a href="index.html" title="Back to Home"><img src="tux.png" alt="KArt's Linux Tux"></a>
+    <div>
+      <h1>KArt's Linux – Custom Kernel Catalog</h1>
+      <p>Security-hardened &amp; performance-tuned Linux kernels &bull; Multi-architecture builds &amp; VM Images</p>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <a class="tab-btn " href="index.html">🟢 Stable Release</a>
+    <a class="tab-btn " href="mainline.html">🧪 Mainline (RC / Dev)</a>
+    <a class="tab-btn " href="vm.html">💿 VM Images</a>
+    <a class="tab-btn " href="release_history.html">📜 Release History</a>
+    <a class="tab-btn " href="tutorial.html">📖 Tutorial</a>
+    <a class="tab-btn active" href="about.html">ℹ️ About</a>
+  </nav>
+
+  <main>
+    
+  </main>
+
+  <section>
+    <div class="box" id="about">
+  <h2>ℹ️ About KArt's Linux</h2>
+  <p>Független, automatizált Linux rendszermag-mérnöki projekt, amely PGP-ellenőrzött kernel.org forrásokból épít biztonsági szempontból keményített és alacsony késleltetésű build-eket. Fontosabb külső hivatkozások: <a href="https://kernel.org">kernel.org</a>, <a href="https://kernelnewbies.org">KernelNewbies</a> és <a href="https://lwn.net">LWN.net</a>.</p>
+</div>
+
+<div class="box disclaimer">
+  <h2>⚖️ Legal Disclaimer</h2>
+  <p>A KArt's Linux a GPLv2 licenc alatt biztosítja a kerneleket. A szerzők semmilyen anyagi vagy jogi felelősséget nem vállalnak az esetleges rendszerleállásokért, adatvesztésekért vagy hardverhibákért.</p>
+</div>
+
+  </section>
+
+  <footer style="text-align:center;padding:18px 10px 8px 10px;color:#4a5568;font-size:0.88rem;border-top:1px solid #cbd5e0;margin-top:10px">
+    &copy; <span id="copyright-year">2026</span> <strong>KArt's Linux</strong> &bull; Built from unmodified upstream Linux kernel sources (GPLv2) &bull; <a href="tutorial.html" style="color:#2b6cb0;text-decoration:none">Tutorial</a> &bull; <a href="about.html" style="color:#2b6cb0;text-decoration:none">About</a>
+  </footer>
+
+  <script>
+    const startYear = 2026;
+    const curYear = new Date().getFullYear();
+    document.getElementById('copyright-year').textContent = curYear > startYear ? `${startYear} - ${curYear}` : `${startYear}`;
+
+    document.addEventListener("click", (e) => {
+      const dd = e.target.closest(".dropdown");
+      const mi = e.target.closest(".more-info");
+      document.querySelectorAll(".dropdown.open").forEach(el => { if (el !== dd) el.classList.remove("open"); });
+      document.querySelectorAll(".more-info.open").forEach(el => { if (el !== mi) el.classList.remove("open"); });
+      if (dd && e.target.closest(".badge")) dd.classList.toggle("open");
+      if (mi && e.target.closest(".info-badge")) mi.classList.toggle("open");
+    });
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        const host = "api." + "github.com";
+        const u = "kartslinux";
+        const res = await fetch(`https://${host}/repos/${u}/${u}.github.io/releases?per_page=50`);
+        if (!res.ok) return;
+        const releases = await res.json();
+        const byTag = {};
+        releases.forEach(r => { byTag[r.tag_name] = r.assets || []; });
+
+        document.querySelectorAll('.info-panel[data-tag]').forEach(panel => {
+          const assets = (byTag[panel.getAttribute('data-tag')] || []).filter(a => a.name !== 'SHA256SUMS.txt');
+          if (assets.length > 0) {
+            const items = assets.map(a => {
+              const sz = a.size >= 1048576 ? (a.size / 1048576).toFixed(2) + ' MB' : (a.size / 1024).toFixed(1) + ' KB';
+              return `<li><code>${a.name}</code> <strong style="white-space:nowrap">(${sz})</strong></li>`;
+            }).join('');
+            panel.insertAdjacentHTML('beforeend', `<hr style="border:0;border-top:1px solid #e2e8f0;margin:8px 0"><strong>Downloads:</strong><ul style="margin:4px 0 0 18px;padding:0;font-size:0.8rem">${items}</ul>`);
+          }
+        });
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>
