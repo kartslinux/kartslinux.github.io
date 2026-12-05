@@ -94,17 +94,24 @@
 
   <section>
     <div class="box">
-  <h2>📘 Technical Guide &amp; Package Overview</h2>
-  <ul>
-    <li><strong>Kernel &amp; Csomagok:</strong> Debian/Ubuntu, RHEL/Fedora és Arch Linux/CachyOS támogatás, valamint VM image-ek és nyers kernel binárisok.</li>
-    <li><strong>Biztonság:</strong> A megerősített szerver- és router-profilok a támadási felület minimalizálása érdekében szándékosan mellőzik az asztali illesztőprogramokat.</li>
-  </ul>
-</div>
+    <h2>📘 Technical Guide &amp; Package Overview</h2>
+    <ul>
+      <li><strong>linux-image-*.deb / kernel-*.rpm:</strong> Core compiled kernel (<code>vmlinuz</code>) and modules for Debian/Ubuntu and RHEL/Fedora.</li>
+      <li><strong>linux-karts-*.pkg.tar.zst:</strong> Native Arch Linux / CachyOS / EndeavourOS kernel package (install via <code>pacman -U</code>).</li>
+      <li><strong>VM Images (.qcow2 / .vmdk / .vdi.zst):</strong> Minimal Debian base system pre-installed with KArt's Linux kernel (default login: <code>root</code> / <code>karts</code>).</li>
+      <li><strong>vmlinuz-*:</strong> Raw standalone kernel binary for custom bootloaders, routers, or embedded boards.</li>
+    </ul>
+    <p><strong>Note:</strong> Hardened server and router profiles intentionally omit desktop drivers to minimize the attack surface.</p>
+  </div>
+
+  
 
 <div class="box disclaimer">
-  <h2>⚖️ Legal Disclaimer</h2>
-  <p>A KArt's Linux a GPLv2 licenc alatt biztosítja a kerneleket. A szerzők semmilyen anyagi vagy jogi felelősséget nem vállalnak az esetleges rendszerleállásokért, adatvesztésekért vagy hardverhibákért.</p>
-</div>
+    <h2>⚖️ Legal Disclaimer</h2>
+    <p>KArt's Linux provides pre-configured builds of the upstream Linux kernel under the GNU General Public License v2 (GPLv2). The authors assume <strong>no financial or legal liability</strong> for any system downtime, data loss, or hardware malfunction.</p>
+  </div>
+
+  
 
   </section>
 
@@ -141,7 +148,7 @@
           if (assets.length > 0) {
             const items = assets.map(a => {
               const sz = a.size >= 1048576 ? (a.size / 1048576).toFixed(2) + ' MB' : (a.size / 1024).toFixed(1) + ' KB';
-              return `<li><code>${a.name}</code> <strong style="white-space:nowrap">(${sz})</strong></li>`;
+              return `<li><a href="${a.browser_download_url}" style="color:#2b6cb0;text-decoration:none"><code>${a.name}</code></a> <strong style="white-space:nowrap">(${sz})</strong></li>`;
             }).join('');
             panel.insertAdjacentHTML('beforeend', `<hr style="border:0;border-top:1px solid #e2e8f0;margin:8px 0"><strong>Downloads:</strong><ul style="margin:4px 0 0 18px;padding:0;font-size:0.8rem">${items}</ul>`);
           }

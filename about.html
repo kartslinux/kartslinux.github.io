@@ -52,15 +52,32 @@
   </main>
 
   <section>
-    <div class="box" id="about">
-  <h2>ℹ️ About KArt's Linux</h2>
-  <p>Független, automatizált Linux rendszermag-mérnöki projekt, amely PGP-ellenőrzött kernel.org forrásokból épít biztonsági szempontból keményített és alacsony késleltetésű build-eket. Fontosabb külső hivatkozások: <a href="https://kernel.org">kernel.org</a>, <a href="https://kernelnewbies.org">KernelNewbies</a> és <a href="https://lwn.net">LWN.net</a>.</p>
-</div>
+    <div class="box" id="about" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;border-left-color:#2b6cb0">
+    <div>
+      <h2>ℹ️ About KArt's Linux</h2>
+      <p style="margin-bottom:0;font-size:0.93rem;color:#2d3748">
+        <strong>KArt's Linux</strong> is an independent, automated Linux kernel engineering project providing specialized, security-hardened, and low-latency builds directly from unmodified, PGP-verified upstream <code>kernel.org</code> sources. Every profile is tailored for a specific workload—from zero-module cloud servers to 1000Hz gaming rigs and embedded ARM64/RISC-V routers.
+      </p>
+    </div>
+    <div>
+      <h2>🔗 Important Links &amp; Resources</h2>
+      <ul style="margin:0 0 0 18px;padding:0;font-size:0.93rem;line-height:1.7">
+        <li><a href="https://kernel.org" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">🐧 Official Linux Kernel Archives (kernel.org)</a></li>
+        <li><a href="https://kernelnewbies.org" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">📖 KernelNewbies – Linux Kernel Changes</a></li>
+        <li><a href="https://lwn.net" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">📰 LWN.net – Kernel Development Coverage</a></li>
+        <li><a href="https://github.com" target="_blank" style="color:#2b6cb0;text-decoration:none;font-weight:600">📦 KArt's Linux GitHub Releases Archive</a></li>
+      </ul>
+    </div>
+  </div>
+
+  
 
 <div class="box disclaimer">
-  <h2>⚖️ Legal Disclaimer</h2>
-  <p>A KArt's Linux a GPLv2 licenc alatt biztosítja a kerneleket. A szerzők semmilyen anyagi vagy jogi felelősséget nem vállalnak az esetleges rendszerleállásokért, adatvesztésekért vagy hardverhibákért.</p>
-</div>
+    <h2>⚖️ Legal Disclaimer</h2>
+    <p>KArt's Linux provides pre-configured builds of the upstream Linux kernel under the GNU General Public License v2 (GPLv2). The authors assume <strong>no financial or legal liability</strong> for any system downtime, data loss, or hardware malfunction.</p>
+  </div>
+
+  
 
   </section>
 
@@ -97,7 +114,7 @@
           if (assets.length > 0) {
             const items = assets.map(a => {
               const sz = a.size >= 1048576 ? (a.size / 1048576).toFixed(2) + ' MB' : (a.size / 1024).toFixed(1) + ' KB';
-              return `<li><code>${a.name}</code> <strong style="white-space:nowrap">(${sz})</strong></li>`;
+              return `<li><a href="${a.browser_download_url}" style="color:#2b6cb0;text-decoration:none"><code>${a.name}</code></a> <strong style="white-space:nowrap">(${sz})</strong></li>`;
             }).join('');
             panel.insertAdjacentHTML('beforeend', `<hr style="border:0;border-top:1px solid #e2e8f0;margin:8px 0"><strong>Downloads:</strong><ul style="margin:4px 0 0 18px;padding:0;font-size:0.8rem">${items}</ul>`);
           }

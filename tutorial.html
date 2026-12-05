@@ -53,14 +53,61 @@
 
   <section>
     <div class="box" id="tutorial">
-  <h2>📖 Installation &amp; Quickstart Tutorial</h2>
-  <p>Részletes telepítési útmutató Linux csomagokhoz (.deb, .rpm, .pkg.tar.zst, vmlinuz), virtuális gép képek futtatásához (QEMU/KVM, VMware, VirtualBox, Raspberry Pi), valamint alapértelmezett fiókok biztonságos keményítéséhez. A teljes HTML tartalom a projekt verziókezelőjében érhető el.</p>
-</div>
+    <h2>📖 Installation &amp; Quickstart Tutorial</h2>
+    <p><strong>1. Installing Kernel Packages on Linux:</strong></p>
+    <ul>
+      <li><strong>Debian / Ubuntu (<code>.deb</code>):</strong><br>
+        <code>sudo dpkg -i linux-image-*.deb linux-headers-*.deb &amp;&amp; sudo update-grub &amp;&amp; sudo reboot</code></li>
+      <li><strong>RHEL / Fedora / Rocky (<code>.rpm</code>):</strong><br>
+        <code>sudo dnf install ./kernel-*.rpm ./kernel-headers-*.rpm &amp;&amp; sudo reboot</code></li>
+      <li><strong>Arch Linux / CachyOS / SteamOS (<code>.pkg.tar.zst</code>):</strong><br>
+        <code>sudo pacman -U linux-karts-*.pkg.tar.zst &amp;&amp; sudo grub-mkconfig -o /boot/grub/grub.cfg &amp;&amp; sudo reboot</code></li>
+      <li><strong>Standalone Binary (<code>vmlinuz</code>) with GRUB:</strong><br>
+        Copy <code>vmlinuz-*</code> to <code>/boot/</code>, then run <code>sudo update-grub</code> (Debian/Ubuntu) or <code>sudo grub-mkconfig -o /boot/grub/grub.cfg</code> (Arch/RHEL).</li>
+    </ul>
+    <p><strong>2. Running Pre-Installed VM Images (Linux &amp; Windows):</strong></p>
+    <ul>
+      <li><strong>QEMU / KVM / Proxmox (<code>.qcow2</code>):</strong><br>
+        Linux CLI: <code>qemu-system-x86_64 -enable-kvm -m 2048 -smp 2 -drive file=vm-web-db-7.3.7.qcow2,format=qcow2</code> (or import into Proxmox/virt-manager).</li>
+      <li><strong>VMware Workstation / Player / ESXi (<code>.vmdk</code>):</strong><br>
+        Create a new VM (Debian 64-bit) &rarr; select <em>Use an existing virtual disk</em> &rarr; browse the downloaded <code>.vmdk</code> file.</li>
+      <li><strong>Oracle VirtualBox (<code>.vdi.zst</code>):</strong><br>
+        Decompress first (Linux: <code>zstd -d *.vdi.zst</code> | Windows: extract with 7-Zip / Zstandard) &rarr; VirtualBox <em>New VM</em> &rarr; <em>Use an Existing Virtual Hard Disk File</em> (<code>.vdi</code>).</li>
+      <li><strong>Raspberry Pi SD Image (<code>.img.xz</code>):</strong><br>
+        Flash directly to a microSD card using <strong>Raspberry Pi Imager</strong> (<em>Use custom image</em>) or <code>xzcat vm-rpi-rtr-*.img.xz | sudo dd of=/dev/sdX bs=4M status=progress</code>.</li>
+    </ul>
+    <p><strong>3. VM First-Boot Checklist &amp; Account Hardening:</strong></p>
+    <ul>
+      <li><strong>Default Credentials:</strong> Log in via console, GUI, or SSH as user <code>karts</code> (password: <code>karts</code>, full <code>sudo</code> privileges) or <code>root</code> (password: <code>karts</code>).</li>
+      <li><strong>Create Your Own Admin &amp; Remove Defaults:</strong><br>
+        <code>sudo adduser yourname &amp;&amp; sudo usermod -aG sudo yourname</code><br>
+        After logging in with your new account, lock <code>root</code> and remove the default <code>karts</code> user: <code>sudo passwd -l root &amp;&amp; sudo userdel -r karts</code></li>
+      <li><strong>Expand Virtual Disk Partition (if resized in hypervisor):</strong><br>
+        <code>sudo apt update &amp;&amp; sudo apt install -y cloud-guest-utils &amp;&amp; sudo growpart /dev/sda 1 &amp;&amp; sudo resize2fs /dev/sda1</code></li>
+    </ul>
+    <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
+    </p>
+    <p><strong>4. Adding Virtual Memory (Swap File or Dedicated Swap Disk):</strong></p>
+    <ul>
+      <li><strong>Recommended Swap Size:</strong> 2 GB swap for VMs with 1–2 GB RAM; 2–4 GB swap for VMs with 4+ GB RAM (in addition to built-in <code>zram</code>).</li>
+      <li><strong>Option A – Create a Swap File on the System Disk:</strong><br>
+        <code>sudo fallocate -l 2G /swapfile &amp;&amp; sudo chmod 600 /swapfile &amp;&amp; sudo mkswap /swapfile &amp;&amp; sudo swapon /swapfile</code><br>
+        Make it permanent: <code>echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
+      <li><strong>Option B – Attach a Dedicated Virtual Swap Disk (VirtualBox / VMware / QEMU):</strong><br>
+        Attach a new 2–4 GB virtual disk in your hypervisor (appears as <code>/dev/sdb</code> or <code>/dev/vdb</code>), then initialize it:<br>
+        <code>sudo mkswap /dev/sdb &amp;&amp; sudo swapon /dev/sdb &amp;&amp; echo '/dev/sdb none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
+    </ul>
+  </div>
+
+  
 
 <div class="box disclaimer">
-  <h2>⚖️ Legal Disclaimer</h2>
-  <p>A KArt's Linux a GPLv2 licenc alatt biztosítja a kerneleket. A szerzők semmilyen anyagi vagy jogi felelősséget nem vállalnak az esetleges rendszerleállásokért, adatvesztésekért vagy hardverhibákért.</p>
-</div>
+    <h2>⚖️ Legal Disclaimer</h2>
+    <p>KArt's Linux provides pre-configured builds of the upstream Linux kernel under the GNU General Public License v2 (GPLv2). The authors assume <strong>no financial or legal liability</strong> for any system downtime, data loss, or hardware malfunction.</p>
+  </div>
+
+  
 
   </section>
 
@@ -97,7 +144,7 @@
           if (assets.length > 0) {
             const items = assets.map(a => {
               const sz = a.size >= 1048576 ? (a.size / 1048576).toFixed(2) + ' MB' : (a.size / 1024).toFixed(1) + ' KB';
-              return `<li><code>${a.name}</code> <strong style="white-space:nowrap">(${sz})</strong></li>`;
+              return `<li><a href="${a.browser_download_url}" style="color:#2b6cb0;text-decoration:none"><code>${a.name}</code></a> <strong style="white-space:nowrap">(${sz})</strong></li>`;
             }).join('');
             panel.insertAdjacentHTML('beforeend', `<hr style="border:0;border-top:1px solid #e2e8f0;margin:8px 0"><strong>Downloads:</strong><ul style="margin:4px 0 0 18px;padding:0;font-size:0.8rem">${items}</ul>`);
           }
