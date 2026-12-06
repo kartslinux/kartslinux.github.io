@@ -34,7 +34,7 @@ td { padding: 10px 14px; vertical-align: middle; }
 tbody tr:nth-last-child(-n+4) .info-panel { bottom: 100%; top: auto; padding-bottom: 6px; }
 .dl-cell { white-space: nowrap; }
 .dropdown { position: relative; display: inline-block; margin-right: 6px; }
-.badge { display: inline-block; padding: 5px 10px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+.badge { display: inline-block; min-width: 78px; text-align: center; box-sizing: border-box; padding: 5px 10px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
 .badge.deb { background: #fed7e2; color: #97266d; border: 1px solid #fbb6ce; }
 .badge.rpm { background: #fed7d7; color: #9b2c2c; border: 1px solid #feb2b2; }
 .badge.arch { background: #ebf8ff; color: #1793d1; border: 1px solid #90cdf4; }
