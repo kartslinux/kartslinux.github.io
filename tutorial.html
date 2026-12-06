@@ -80,6 +80,10 @@
         Decompress first (Linux: <code>zstd -d *.vdi.zst</code> | Windows: extract with 7-Zip / Zstandard) &rarr; VirtualBox <em>New VM</em> &rarr; <em>Use an Existing Virtual Hard Disk File</em> (<code>.vdi</code>).</li>
       <li><strong>Raspberry Pi SD Image (<code>.img.xz</code>):</strong><br>
         Flash directly to a microSD card using <strong>Raspberry Pi Imager</strong> (<em>Use custom image</em>) or <code>xzcat vm-rpi-rtr-*.img.xz | sudo dd of=/dev/sdX bs=4M status=progress</code>.</li>
+      <li><strong>Cloning <code>VM-HOM-LAB</code> Directly onto a Physical Mini-PC SSD (Bare-Metal):</strong><br>
+        Boot your Mini-PC (e.g., Intel N100 / Ryzen) from any Linux Live USB, download <code>vm-hom-lab-*.qcow2</code>, and write it directly to the internal NVMe/SATA drive:<br>
+        <code>sudo qemu-img convert -f qcow2 -O raw vm-hom-lab-*.qcow2 /dev/nvme0n1</code><br>
+        Expand the root partition to fill the SSD: <code>sudo growpart /dev/nvme0n1 1 &amp;&amp; sudo resize2fs /dev/nvme0n1p1</code>, then reboot without the USB stick.</li>
     </ul>
     <p><strong>3. VM First-Boot Checklist &amp; Account Hardening:</strong></p>
     <ul>
