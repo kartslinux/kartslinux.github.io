@@ -55,93 +55,93 @@
 
   <section>
     <div class="box" id="tutorial">
-    <h2>📖 Installation &amp; Quickstart Tutorial</h2>
-        <details class="tut-acc">
-  <summary>0. Recommended VM Hardware Allocation &amp; Who Each Image Is For:</summary>
-  <div class="tut-body"><ul>
-      <li><strong>Server &amp; Container VMs (<code>VM-WEB-DB</code>, <code>VM-NAS-STR</code>, <code>VM-CTR-K8S</code>):</strong> Allocate <strong>1–2 GB RAM</strong> and 1–2 vCPUs. Ideal for developers and sysadmins who want an instant server environment without manual installation.</li>
-      <li><strong>Desktop &amp; Gaming VMs (<code>VM-DSK-OFF</code>, <code>VM-DSK-GAM</code>):</strong> Allocate at least <strong>2 GB RAM</strong> (4 GB for gaming/heavy browsing) and 2+ vCPUs. While the XFCE desktop itself uses only ~250–380 MB RAM, modern web browsers (Firefox/YouTube) require at least 2 GB physical RAM for smooth video playback. Great for beginners testing Linux safely before installing on bare metal.</li>
-    </ul>  <details class="tut-acc">
-  <summary>🔒 Zero-Touch Automated Build Guarantee</summary>
-  <div class="tut-body"><p style="margin:0">All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.</p></div>
-</details>
-</div>
-</details>
-    <details class="tut-acc">
-  <summary>1. Installing Kernel Packages on Linux:</summary>
-  <div class="tut-body"><ul>
-      <li><strong>Debian / Ubuntu (<code>.deb</code>):</strong><br>
-        <code>sudo dpkg -i linux-image-*.deb linux-headers-*.deb &amp;&amp; sudo update-grub &amp;&amp; sudo reboot</code></li>
-      <li><strong>RHEL / Fedora / Rocky (<code>.rpm</code>):</strong><br>
-        <code>sudo dnf install ./kernel-*.rpm ./kernel-headers-*.rpm &amp;&amp; sudo reboot</code></li>
-      <li><strong>Arch Linux / CachyOS / SteamOS (<code>.pkg.tar.zst</code>):</strong><br>
-        <code>sudo pacman -U linux-karts-*.pkg.tar.zst &amp;&amp; sudo grub-mkconfig -o /boot/grub/grub.cfg &amp;&amp; sudo reboot</code></li>
-      <li><strong>Standalone Binary (<code>vmlinuz</code>) with GRUB:</strong><br>
-        Copy <code>vmlinuz-*</code> to <code>/boot/</code>, then run <code>sudo update-grub</code> (Debian/Ubuntu) or <code>sudo grub-mkconfig -o /boot/grub/grub.cfg</code> (Arch/RHEL).</li>
-    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
-</div>
-</details>
-    <details class="tut-acc">
-  <summary>2. Running Pre-Installed VM Images (Linux &amp; Windows):</summary>
-  <div class="tut-body"><ul>
-      <li><strong>QEMU / KVM / Proxmox (<code>.qcow2</code>):</strong><br>
-        Linux CLI: <code>qemu-system-x86_64 -enable-kvm -m 2048 -smp 2 -drive file=vm-web-db-7.3.7.qcow2,format=qcow2</code> (or import into Proxmox/virt-manager).</li>
-      <li><strong>VMware Workstation / Player / ESXi (<code>.vmdk</code>):</strong><br>
-        Create a new VM (Debian 64-bit) &rarr; select <em>Use an existing virtual disk</em> &rarr; browse the downloaded <code>.vmdk</code> file.</li>
-      <li><strong>Oracle VirtualBox (<code>.vdi.zst</code>):</strong><br>
-        Decompress first (Linux: <code>zstd -d *.vdi.zst</code> | Windows: extract with 7-Zip / Zstandard) &rarr; VirtualBox <em>New VM</em> &rarr; <em>Use an Existing Virtual Hard Disk File</em> (<code>.vdi</code>).</li>
-      <li><strong>Raspberry Pi SD Image (<code>.img.xz</code>):</strong><br>
-        Flash directly to a microSD card using <strong>Raspberry Pi Imager</strong> (<em>Use custom image</em>) or <code>xzcat vm-rpi-rtr-*.img.xz | sudo dd of=/dev/sdX bs=4M status=progress</code>.</li>
-      <li><strong>Cloning <code>VM-HOM-LAB</code> Directly onto a Physical Mini-PC SSD (Bare-Metal):</strong><br>
-        Boot your Mini-PC (e.g., Intel N100 / Ryzen) from any Linux Live USB, download <code>vm-hom-lab-*.qcow2</code>, and write it directly to the internal NVMe/SATA drive:<br>
-        <code>sudo qemu-img convert -f qcow2 -O raw vm-hom-lab-*.qcow2 /dev/nvme0n1</code><br>
-        Expand the root partition to fill the SSD: <code>sudo growpart /dev/nvme0n1 1 &amp;&amp; sudo resize2fs /dev/nvme0n1p1</code>, then reboot without the USB stick.</li>
-    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
-</div>
-</details>
-    <details class="tut-acc">
-  <summary><span>3. VM First-Boot Checklist &amp; Account Hardening <span class="imp-warn">- particularly important!</span></span></summary>
-  <div class="tut-body"><ul>
-      <li><strong>Default Credentials:</strong> Log in via console, GUI, or SSH as user <code>karts</code> (password: <code>karts</code>, full <code>sudo</code> privileges) or <code>root</code> (password: <code>karts</code>).</li>
-      <li style="background:#fff5f5;border:1px solid #feb2b2;border-left:5px solid #e53e3e;padding:12px 14px;border-radius:6px;margin:8px 0;list-style-position:inside">
-        <strong style="color:#9b2c2c;font-size:0.98rem">⚠️ Create Your Own Admin &amp; Remove Defaults:</strong><br>
-        <code>sudo adduser yourname &amp;&amp; sudo usermod -aG sudo yourname</code><br>
-        <span style="display:inline-block;margin-top:6px;color:#9b2c2c;font-weight:700">❗ This step is the individual responsibility of every user!</span><br>
-        After logging in with your new account, lock <code>root</code> and remove the default <code>karts</code> user: <code>sudo passwd -l root &amp;&amp; sudo userdel -r karts</code>
-      </li>
-      <li><strong>Expand Virtual Disk Partition (if resized in hypervisor):</strong><br>
-        <code>sudo apt update &amp;&amp; sudo apt install -y cloud-guest-utils &amp;&amp; sudo growpart /dev/sda 1 &amp;&amp; sudo resize2fs /dev/sda1</code></li>
-    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
-</div>
-</details>
-    
-    <details class="tut-acc">
-  <summary>4. Adding Virtual Memory (Swap File or Dedicated Swap Disk):</summary>
-  <div class="tut-body"><ul>
-      <li><strong>Recommended Swap Size:</strong> 2 GB swap for VMs with 1–2 GB RAM; 2–4 GB swap for VMs with 4+ GB RAM (in addition to built-in <code>zram</code>).</li>
-      <li><strong>Option A – Create a Swap File on the System Disk:</strong><br>
-        <code>sudo fallocate -l 2G /swapfile &amp;&amp; sudo chmod 600 /swapfile &amp;&amp; sudo mkswap /swapfile &amp;&amp; sudo swapon /swapfile</code><br>
-        Make it permanent: <code>echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
-      <li><strong>Option B – Attach a Dedicated Virtual Swap Disk (VirtualBox / VMware / QEMU):</strong><br>
-        Attach a new 2–4 GB virtual disk in your hypervisor (appears as <code>/dev/sdb</code> or <code>/dev/vdb</code>), then initialize it:<br>
-        <code>sudo mkswap /dev/sdb &amp;&amp; sudo swapon /dev/sdb &amp;&amp; echo '/dev/sdb none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
-    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
-</div>
-</details>
-    <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
-</div>
+  <h2>📖 Installation &amp; Quickstart Tutorial</h2>
 
-  
+  <details class="tut-acc">
+    <summary>0. Recommended VM Hardware Allocation &amp; Target Audience</summary>
+    <div class="tut-body">
+      <ul>
+        <li><strong>Server &amp; Container VMs (<code>VM-WEB-DB</code>, <code>VM-NAS-STR</code>, <code>VM-CTR-K8S</code>, <code>VM-HOM-LAB</code>):</strong> Allocate <strong>1–2 GB RAM</strong> (8+ GB for hosting nested VMs) and 1–2 vCPUs. Ideal for developers and sysadmins who want an instant server environment without manual installation.</li>
+        <li><strong>Desktop &amp; Gaming VMs (<code>VM-DSK-OFF</code>, <code>VM-DSK-GAM</code>):</strong> Allocate at least <strong>2 GB RAM</strong> (4 GB for gaming/heavy browsing) and 2+ vCPUs. While the XFCE desktop itself uses only ~250–380 MB RAM, modern web browsers (Firefox/YouTube) require at least 2 GB physical RAM for smooth video playback. Great for beginners testing Linux safely before installing on bare metal.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="tut-acc">
+    <summary>1. Installing Kernel Packages on Linux</summary>
+    <div class="tut-body">
+      <ul>
+        <li><strong>Debian / Ubuntu (<code>.deb</code>):</strong><br>
+          <code>sudo dpkg -i linux-image-*.deb linux-headers-*.deb &amp;&amp; sudo update-grub &amp;&amp; sudo reboot</code></li>
+        <li><strong>RHEL / Fedora / Rocky (<code>.rpm</code>):</strong><br>
+          <code>sudo dnf install ./kernel-*.rpm ./kernel-headers-*.rpm &amp;&amp; sudo reboot</code></li>
+        <li><strong>Arch Linux / CachyOS / SteamOS (<code>.pkg.tar.zst</code>):</strong><br>
+          <code>sudo pacman -U linux-karts-*.pkg.tar.zst &amp;&amp; sudo grub-mkconfig -o /boot/grub/grub.cfg &amp;&amp; sudo reboot</code></li>
+        <li><strong>Standalone Binary (<code>vmlinuz</code>) with GRUB:</strong><br>
+          Copy <code>vmlinuz-*</code> to <code>/boot/</code>, then run <code>sudo update-grub</code> (Debian/Ubuntu) or <code>sudo grub-mkconfig -o /boot/grub/grub.cfg</code> (Arch/RHEL).</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="tut-acc">
+    <summary>2. Running Pre-Installed VM Images (Linux &amp; Windows)</summary>
+    <div class="tut-body">
+      <ul>
+        <li><strong>QEMU / KVM / Proxmox (<code>.qcow2</code>):</strong><br>
+          Linux CLI: <code>qemu-system-x86_64 -enable-kvm -m 2048 -smp 2 -drive file=vm-web-db-7.3.8.qcow2,format=qcow2</code> (or import into Proxmox/virt-manager).</li>
+        <li><strong>VMware Workstation / Player / ESXi (<code>.vmdk</code>):</strong><br>
+          Create a new VM (Debian 64-bit) &rarr; select <em>Use an existing virtual disk</em> &rarr; browse the downloaded <code>.vmdk</code> file.</li>
+        <li><strong>Oracle VirtualBox (<code>.vdi.zst</code>):</strong><br>
+          Decompress first (Linux: <code>zstd -d *.vdi.zst</code> | Windows: extract with 7-Zip / Zstandard) &rarr; VirtualBox <em>New VM</em> &rarr; <em>Use an Existing Virtual Hard Disk File</em> (<code>.vdi</code>).</li>
+        <li><strong>Raspberry Pi SD Image (<code>.img.xz</code>):</strong><br>
+          Flash directly to a microSD card using <strong>Raspberry Pi Imager</strong> (<em>Use custom image</em>) or <code>xzcat vm-rpi-rtr-*.img.xz | sudo dd of=/dev/sdX bs=4M status=progress</code>.</li>
+        <li><strong>Cloning <code>VM-HOM-LAB</code> Directly onto a Physical Mini-PC SSD (Bare-Metal):</strong><br>
+          Boot your Mini-PC (e.g., Intel N100 / Ryzen) from any Linux Live USB, download <code>vm-hom-lab-*.qcow2</code>, and write it directly to the internal NVMe/SATA drive:<br>
+          <code>sudo qemu-img convert -f qcow2 -O raw vm-hom-lab-*.qcow2 /dev/nvme0n1</code><br>
+          Expand the root partition to fill the SSD: <code>sudo growpart /dev/nvme0n1 1 &amp;&amp; sudo resize2fs /dev/nvme0n1p1</code>, then reboot without the USB stick.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="tut-acc">
+    <summary><span>3. VM First-Boot Checklist &amp; Account Hardening <span class="imp-warn">- particularly important!</span></span></summary>
+    <div class="tut-body">
+      <ul>
+        <li><strong>Default Credentials:</strong> Log in via console, GUI, or SSH as user <code>karts</code> (password: <code>karts</code>, full <code>sudo</code> privileges) or <code>root</code> (password: <code>karts</code>).</li>
+        <li class="warn-box">
+          <strong class="imp-warn" style="font-size:0.98rem">⚠️ Create Your Own Admin &amp; Remove Defaults:</strong><br>
+          <code>sudo adduser yourname &amp;&amp; sudo usermod -aG sudo yourname</code><br>
+          <span class="imp-warn" style="display:inline-block;margin-top:6px">❗ This step is the individual responsibility of every user!</span><br>
+          After logging in with your new account, lock <code>root</code> and remove the default <code>karts</code> user: <code>sudo passwd -l root &amp;&amp; sudo userdel -r karts</code>
+        </li>
+        <li><strong>Expand Virtual Disk Partition (if resized in hypervisor):</strong><br>
+          <code>sudo apt update &amp;&amp; sudo apt install -y cloud-guest-utils &amp;&amp; sudo growpart /dev/sda 1 &amp;&amp; sudo resize2fs /dev/sda1</code></li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="tut-acc">
+    <summary>4. Adding Virtual Memory (Swap File or Dedicated Swap Disk)</summary>
+    <div class="tut-body">
+      <ul>
+        <li><strong>Recommended Swap Size:</strong> 2 GB swap for VMs with 1–2 GB RAM; 2–4 GB swap for VMs with 4+ GB RAM (in addition to built-in <code>zram</code>).</li>
+        <li><strong>Option A – Create a Swap File on the System Disk:</strong><br>
+          <code>sudo fallocate -l 2G /swapfile &amp;&amp; sudo chmod 600 /swapfile &amp;&amp; sudo mkswap /swapfile &amp;&amp; sudo swapon /swapfile</code><br>
+          Make it permanent: <code>echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
+        <li><strong>Option B – Attach a Dedicated Virtual Swap Disk (VirtualBox / VMware / QEMU):</strong><br>
+          Attach a new 2–4 GB virtual disk in your hypervisor (appears as <code>/dev/sdb</code> or <code>/dev/vdb</code>), then initialize it:<br>
+          <code>sudo mkswap /dev/sdb &amp;&amp; sudo swapon /dev/sdb &amp;&amp; echo '/dev/sdb none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="tut-acc">
+    <summary>🔒 Zero-Touch Automated Build Guarantee</summary>
+    <div class="tut-body">
+      <p style="margin:0">All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.</p>
+    </div>
+  </details>
+</div>
 
 <div class="box disclaimer">
     <h2>⚖️ Legal Disclaimer</h2>
