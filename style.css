@@ -50,3 +50,48 @@ tbody tr:nth-last-child(-n+4) .dropdown-content { bottom: 100%; top: auto; paddi
 .box h2 { margin-top: 0; font-size: 1.2rem; color: #2d3748; }
 .disclaimer { border-left-color: #e53e3e; background: #fff5f5; }
 .disclaimer h2 { color: #9b2c2c; }
+
+/* Lenyitható Tutorial fejezetek */
+details.tut-acc { border: 1px solid #cbd5e0; border-radius: 8px; margin-bottom: 10px; background: #f8fafc; overflow: hidden; }
+details.tut-acc summary { padding: 12px 16px; font-weight: 700; color: #1a365d; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+details.tut-acc summary::-webkit-details-marker { display: none; }
+details.tut-acc summary::after { content: "▼"; font-size: 0.8rem; color: #2b6cb0; transition: transform 0.2s; }
+details.tut-acc[open] summary::after { transform: rotate(180deg); }
+details.tut-acc[open] summary { background: #ebf8ff; border-bottom: 1px solid #bee3f8; }
+details.tut-acc .tut-body { padding: 12px 16px; background: #fff; }
+
+/* Dark / Normal Mode kapcsológomb és sötét téma */
+.theme-btn { padding: 8px 14px; border-radius: 8px; border: 1px solid #3182ce; background: #ebf8ff; color: #1a365d; font-weight: 700; cursor: pointer; font-size: 0.86rem; white-space: nowrap; }
+.theme-btn:hover { background: #bee3f8; }
+
+body.dark { background-color: #111827; color: #e2e8f0; }
+body.dark header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border-color: #334155; color: #f8fafc; }
+body.dark header h1 { color: #93c5fd; }
+body.dark header p { color: #cbd5e1; }
+body.dark .theme-btn { background: #1e293b; color: #f8fafc; border-color: #475569; }
+body.dark .theme-btn:hover { background: #334155; }
+body.dark .tabs { border-bottom-color: #334155; }
+body.dark .tab-btn { background: #1e293b; color: #cbd5e1; border-color: #334155; }
+body.dark .tab-btn:hover { background: #334155; color: #fff; }
+body.dark .tab-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
+body.dark .table-wrap, body.dark .box { background: rgba(30, 41, 59, 0.96); color: #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.4); }
+body.dark .box h2 { color: #93c5fd; }
+body.dark .version-banner { background: #0f172a; color: #e2e8f0; border-bottom-color: #334155; }
+body.dark .version-banner a { color: #60a5fa; }
+body.dark th { background: #0f172a; color: #93c5fd; border-bottom-color: #334155; }
+body.dark .idx-cell { background: #0f172a; color: #94a3b8; border-bottom-color: #334155; }
+body.dark .code-cell { color: #60a5fa; }
+body.dark .row-top td { border-top-color: #334155; }
+body.dark .row-desc td { background: #172033; color: #cbd5e1; border-bottom-color: #334155; }
+body.dark .info-badge { background: #0f172a; color: #93c5fd; border-color: #475569; }
+body.dark .info-panel, body.dark .dropdown-content { background: #1e293b; color: #e2e8f0; border-color: #475569; }
+body.dark .dd-title { background: #0f172a; color: #94a3b8; }
+body.dark .dropdown-content a { color: #e2e8f0; border-bottom-color: #334155; }
+body.dark .dropdown-content a:hover { background: #334155; color: #93c5fd; }
+body.dark .disclaimer { background: #2d161c; border-left-color: #f56565; }
+body.dark .disclaimer h2 { color: #feb2b2; }
+body.dark details.tut-acc { background: #0f172a; border-color: #334155; }
+body.dark details.tut-acc summary { color: #93c5fd; }
+body.dark details.tut-acc[open] summary { background: #1e293b; border-bottom-color: #334155; }
+body.dark details.tut-acc .tut-body { background: #172033; }
+body.dark code { background: #0f172a; color: #93c5fd; padding: 1px 5px; border-radius: 4px; }

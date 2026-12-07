@@ -32,3 +32,9 @@
   .info-panel { position: static; width: 100%; max-width: 100%; max-height: none; margin-top: 8px; box-shadow: none; border: 1px solid #90cdf4; background: #ebf8ff; }
   .box { padding: 16px; }
 }
+
+@media (max-width: 768px) {
+  body.dark .row-top { background: #1e293b; border-color: #334155; }
+  body.dark .row-desc { background: #172033; border-color: #334155; }
+  body.dark .info-panel { background: #0f172a; border-color: #3b82f6; }
+}
