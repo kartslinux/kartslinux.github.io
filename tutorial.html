@@ -32,10 +32,11 @@
 <body>
   <header>
     <a href="index.html" title="Back to Home"><img src="tux.png" alt="KArt's Linux Tux"></a>
-    <div>
+    <div style="flex:1">
       <h1>KArt's Linux – Custom Kernel Catalog</h1>
       <p>Security-hardened &amp; performance-tuned Linux kernels &bull; Multi-architecture builds &amp; VM Images</p>
     </div>
+    <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Switch Light / Dark Mode">🌙 Dark Mode</button>
   </header>
 
   <nav class="tabs">
@@ -59,7 +60,10 @@
   <div class="tut-body"><ul>
       <li><strong>Server &amp; Container VMs (<code>VM-WEB-DB</code>, <code>VM-NAS-STR</code>, <code>VM-CTR-K8S</code>):</strong> Allocate <strong>1–2 GB RAM</strong> and 1–2 vCPUs. Ideal for developers and sysadmins who want an instant server environment without manual installation.</li>
       <li><strong>Desktop &amp; Gaming VMs (<code>VM-DSK-OFF</code>, <code>VM-DSK-GAM</code>):</strong> Allocate at least <strong>2 GB RAM</strong> (4 GB for gaming/heavy browsing) and 2+ vCPUs. While the XFCE desktop itself uses only ~250–380 MB RAM, modern web browsers (Firefox/YouTube) require at least 2 GB physical RAM for smooth video playback. Great for beginners testing Linux safely before installing on bare metal.</li>
-    </ul></div>
+    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
+    </p>
+</div>
 </details>
     <details class="tut-acc">
   <summary>1. Installing Kernel Packages on Linux:</summary>
@@ -72,7 +76,10 @@
         <code>sudo pacman -U linux-karts-*.pkg.tar.zst &amp;&amp; sudo grub-mkconfig -o /boot/grub/grub.cfg &amp;&amp; sudo reboot</code></li>
       <li><strong>Standalone Binary (<code>vmlinuz</code>) with GRUB:</strong><br>
         Copy <code>vmlinuz-*</code> to <code>/boot/</code>, then run <code>sudo update-grub</code> (Debian/Ubuntu) or <code>sudo grub-mkconfig -o /boot/grub/grub.cfg</code> (Arch/RHEL).</li>
-    </ul></div>
+    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
+    </p>
+</div>
 </details>
     <details class="tut-acc">
   <summary>2. Running Pre-Installed VM Images (Linux &amp; Windows):</summary>
@@ -89,7 +96,10 @@
         Boot your Mini-PC (e.g., Intel N100 / Ryzen) from any Linux Live USB, download <code>vm-hom-lab-*.qcow2</code>, and write it directly to the internal NVMe/SATA drive:<br>
         <code>sudo qemu-img convert -f qcow2 -O raw vm-hom-lab-*.qcow2 /dev/nvme0n1</code><br>
         Expand the root partition to fill the SSD: <code>sudo growpart /dev/nvme0n1 1 &amp;&amp; sudo resize2fs /dev/nvme0n1p1</code>, then reboot without the USB stick.</li>
-    </ul></div>
+    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
+    </p>
+</div>
 </details>
     <details class="tut-acc">
   <summary>3. VM First-Boot Checklist &amp; Account Hardening:</summary>
@@ -103,11 +113,12 @@
       </li>
       <li><strong>Expand Virtual Disk Partition (if resized in hypervisor):</strong><br>
         <code>sudo apt update &amp;&amp; sudo apt install -y cloud-guest-utils &amp;&amp; sudo growpart /dev/sda 1 &amp;&amp; sudo resize2fs /dev/sda1</code></li>
-    </ul></div>
-</details>
-    <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
       <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
     </p>
+</div>
+</details>
+    
     <details class="tut-acc">
   <summary>4. Adding Virtual Memory (Swap File or Dedicated Swap Disk):</summary>
   <div class="tut-body"><ul>
@@ -118,9 +129,15 @@
       <li><strong>Option B – Attach a Dedicated Virtual Swap Disk (VirtualBox / VMware / QEMU):</strong><br>
         Attach a new 2–4 GB virtual disk in your hypervisor (appears as <code>/dev/sdb</code> or <code>/dev/vdb</code>), then initialize it:<br>
         <code>sudo mkswap /dev/sdb &amp;&amp; sudo swapon /dev/sdb &amp;&amp; echo '/dev/sdb none swap sw 0 0' | sudo tee -a /etc/fstab</code></li>
-    </ul></div>
+    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
+    </p>
+</div>
 </details>
-  </div>
+    <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
+      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
+    </p>
+</div>
 
   
 
