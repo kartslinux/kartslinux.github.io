@@ -95,3 +95,22 @@ body.dark details.tut-acc summary { color: #93c5fd; }
 body.dark details.tut-acc[open] summary { background: #1e293b; border-bottom-color: #334155; }
 body.dark details.tut-acc .tut-body { background: #172033; }
 body.dark code { background: #0f172a; color: #93c5fd; padding: 1px 5px; border-radius: 4px; }
+
+/* Kiemelt figyelmeztetés a Tutorial 3. fejezetében */
+.imp-warn { color: #c53030; font-weight: 800; }
+body.dark .imp-warn { color: #fc8181; }
+
+/* About szöveg sötét módban a címsor színével */
+body.dark #about p { color: #93c5fd; }
+
+/* Release History kártyák egységes stílusa */
+.hist-notes-wrap { padding: 14px 16px; background: #fcfcfd; border-bottom: 1px solid #e2e8f0; }
+.hist-card { margin-bottom: 12px; padding: 14px 16px; background: #fff; border: 1px solid #bee3f8; border-left: 5px solid #2b6cb0; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); }
+.hist-title { color: #1a365d; font-size: 0.98rem; }
+.hist-list { margin: 0 0 0 18px; padding: 0; font-size: 0.88rem; color: #2d3748; line-height: 1.55; }
+
+body.dark .hist-notes-wrap { background: #0f172a; border-bottom-color: #334155; }
+body.dark .hist-card { background: #1e293b; border-color: #334155; border-left-color: #3b82f6; }
+body.dark .hist-title { color: #93c5fd; }
+body.dark .hist-list { color: #e2e8f0; }
+body.dark .hist-card a { color: #60a5fa !important; }

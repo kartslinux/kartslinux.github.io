@@ -61,9 +61,10 @@
   <div class="tut-body"><ul>
       <li><strong>Server &amp; Container VMs (<code>VM-WEB-DB</code>, <code>VM-NAS-STR</code>, <code>VM-CTR-K8S</code>):</strong> Allocate <strong>1–2 GB RAM</strong> and 1–2 vCPUs. Ideal for developers and sysadmins who want an instant server environment without manual installation.</li>
       <li><strong>Desktop &amp; Gaming VMs (<code>VM-DSK-OFF</code>, <code>VM-DSK-GAM</code>):</strong> Allocate at least <strong>2 GB RAM</strong> (4 GB for gaming/heavy browsing) and 2+ vCPUs. While the XFCE desktop itself uses only ~250–380 MB RAM, modern web browsers (Firefox/YouTube) require at least 2 GB physical RAM for smooth video playback. Great for beginners testing Linux safely before installing on bare metal.</li>
-    </ul>  <p style="background:#ebf8ff;padding:10px 14px;border-radius:6px;border-left:4px solid #2b6cb0;font-size:0.9rem;margin-bottom:0">
-      <strong>🔒 Zero-Touch Automated Build Guarantee:</strong> All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.
-    </p>
+    </ul>  <details class="tut-acc">
+  <summary>🔒 Zero-Touch Automated Build Guarantee</summary>
+  <div class="tut-body"><p style="margin:0">All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.</p></div>
+</details>
 </div>
 </details>
     <details class="tut-acc">
@@ -103,7 +104,7 @@
 </div>
 </details>
     <details class="tut-acc">
-  <summary>3. VM First-Boot Checklist &amp; Account Hardening:</summary>
+  <summary><span>3. VM First-Boot Checklist &amp; Account Hardening <span class="imp-warn">- particularly important!</span></span></summary>
   <div class="tut-body"><ul>
       <li><strong>Default Credentials:</strong> Log in via console, GUI, or SSH as user <code>karts</code> (password: <code>karts</code>, full <code>sudo</code> privileges) or <code>root</code> (password: <code>karts</code>).</li>
       <li style="background:#fff5f5;border:1px solid #feb2b2;border-left:5px solid #e53e3e;padding:12px 14px;border-radius:6px;margin:8px 0;list-style-position:inside">
