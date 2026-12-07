@@ -90,7 +90,7 @@
   </section>
 
   <footer style="text-align:center;padding:18px 10px 8px 10px;color:#4a5568;font-size:0.88rem;border-top:1px solid #cbd5e0;margin-top:10px">
-    &copy; <span id="copyright-year">2026</span> <strong>KArt's Linux</strong> &bull; Built from unmodified upstream Linux kernel sources (GPLv2) &bull; <a href="tutorial.html" style="color:#2b6cb0;text-decoration:none">Tutorial</a> &bull; <a href="about.html" style="color:#2b6cb0;text-decoration:none">About</a>
+    &copy; <span id="copyright-year">2026</span> <strong>KArt's Linux</strong> &bull; Built from unmodified upstream Linux kernel sources (GPLv2) &bull; <a href="tutorial.html" style="color:#2b6cb0;text-decoration:none">Tutorial</a> &bull; <a href="about.html" style="color:#2b6cb0;text-decoration:none">About</a> &bull; <a href="about.html#donate" style="color:#2b6cb0;text-decoration:none">Donate</a>
   </footer>
 
   <script>
@@ -104,6 +104,15 @@
       updateThemeBtn();
     }
     updateThemeBtn();
+
+    function copyCrypto(elemId, btn) {
+      const addr = document.getElementById(elemId).textContent.trim();
+      navigator.clipboard.writeText(addr).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = '✅ Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 2000);
+      });
+    }
 
     const startYear = 2026;
     const curYear = new Date().getFullYear();
