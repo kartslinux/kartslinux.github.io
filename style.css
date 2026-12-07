@@ -131,9 +131,26 @@ body.dark .copy-btn { background: #1e293b; border-color: #475569; color: #f8fafc
 body.dark .copy-btn:hover { background: #334155; }
 body.dark .qr-img { border-color: #475569; }
 
-/* Donate lebegő kártya balra igazított nyitása és teljes magasságú QR megjelenítés */
-.donate-panel { left: 0; right: auto; width: 420px; max-height: none; overflow: visible; }
+/* Donate lebegő kártya: a jelvénytől jobbra és felfelé nyílik, fix mérettel */
+.donate-panel {
+  left: 0 !important;
+  right: auto !important;
+  bottom: 100% !important;
+  top: auto !important;
+  margin-bottom: 8px;
+  width: 390px;
+  height: 255px;
+  max-height: none;
+  overflow: hidden;
+  box-sizing: border-box;
+}
 @media (max-width: 768px) {
-  .donate-item { width: auto; }
-  .donate-panel { position: static; width: 100%; margin-top: 8px; }
+  .donate-item { width: 100%; }
+  .donate-panel {
+    position: static !important;
+    width: 100%;
+    height: auto;
+    margin-top: 8px;
+    margin-bottom: 0;
+  }
 }
