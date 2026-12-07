@@ -141,6 +141,7 @@ body.dark .warn-box { background: #2d161c; border-color: #9b2c2c; border-left-co
   justify-content: center !important;
   gap: 8px !important;
 }
+.donate-panel .qr-img { margin-top: 14px !important; display: inline-block; }
 .donate-panel .crypto-box {
   white-space: nowrap !important;
   word-break: normal !important;
@@ -160,7 +161,8 @@ body.dark .warn-box { background: #2d161c; border-color: #9b2c2c; border-left-co
   .donate-panel .crypto-row {
     flex-wrap: wrap !important;
   }
-  .donate-panel .crypto-box {
+  .donate-panel .qr-img { margin-top: 14px !important; display: inline-block; }
+.donate-panel .crypto-box {
     white-space: normal !important;
     word-break: break-all !important;
   }
