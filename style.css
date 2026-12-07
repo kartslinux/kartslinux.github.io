@@ -131,37 +131,49 @@ body.dark .copy-btn { background: #1e293b; border-color: #475569; color: #f8fafc
 body.dark .copy-btn:hover { background: #334155; }
 body.dark .qr-img { border-color: #475569; }
 
-/* Donate lebegő kártya: a jelvénytől jobbra és felfelé nyílik, automatikus tartalom-illesztéssel */
+/* Donate lebegő kártya: a jelvénytől jobbra és felfelé nyílik, egysoros tárcacímmel */
 .donate-panel {
   left: 0 !important;
   right: auto !important;
   bottom: 100% !important;
   top: auto !important;
   margin-bottom: 8px;
-  width: max-content;
-  min-width: 380px;
-  max-width: min(480px, 90vw);
+  width: auto !important;
+  min-width: 360px !important;
+  max-width: 92vw !important;
   height: auto !important;
   max-height: none !important;
   overflow: visible !important;
-  box-sizing: border-box;
-  padding-bottom: 18px;
+  padding: 16px 18px !important;
 }
 .donate-panel .crypto-row {
-  flex-wrap: nowrap;
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+}
+.donate-panel .crypto-box {
+  white-space: nowrap !important;
+  word-break: normal !important;
+  font-size: 0.86rem !important;
+  padding: 7px 10px !important;
 }
 @media (max-width: 768px) {
   .donate-item { width: 100%; }
   .donate-panel {
     position: static !important;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    height: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
     margin-top: 8px;
     margin-bottom: 0;
   }
   .donate-panel .crypto-row {
-    flex-wrap: wrap;
+    flex-wrap: wrap !important;
+  }
+  .donate-panel .crypto-box {
+    white-space: normal !important;
+    word-break: break-all !important;
   }
 }
