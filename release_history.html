@@ -108,9 +108,9 @@
     function copyCrypto(elemId, btn) {
       const addr = document.getElementById(elemId).textContent.trim();
       navigator.clipboard.writeText(addr).then(() => {
-        const orig = btn.textContent;
-        btn.textContent = '✅ Copied!';
-        setTimeout(() => { btn.textContent = orig; }, 2000);
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<svg style="width:1.1em;height:1.1em;vertical-align:middle;fill:#38a169" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>';
+        setTimeout(() => { btn.innerHTML = orig; }, 1800);
       });
     }
 
