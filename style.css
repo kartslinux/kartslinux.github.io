@@ -199,3 +199,8 @@ body.dark .ftp-copy { background: #1e293b; border-color: #475569; color: #e2e8f0
 
 .ftp-size { margin-left: auto; margin-right: 6px; color: #64748b; font-size: 0.76rem; white-space: nowrap; }
 body.dark .ftp-size { color: #94a3b8; }
+
+/* Görgethető Release History táblázat és Cikkválogatás panel */
+.hist-table-scroll { max-height: 340px; overflow-y: auto; border-radius: 0 0 10px 10px; }
+.hist-table-scroll thead th { position: sticky; top: 0; z-index: 10; }
+.news-scroll { max-height: 420px; overflow-y: auto; padding-right: 6px; }
