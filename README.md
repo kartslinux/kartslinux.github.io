@@ -3,8 +3,8 @@
 # <img src="https://kartslinux.github.io/tux.png" width="34" style="vertical-align:-6px"> KArt's Linux – Custom Security-Hardened & High-Performance Linux Kernels
 
 [![Website](https://shields.io)](https://kartslinux.github.io)
-[![License: GPL v2](https://shields.io)](https://gnu.org)
-[![Zero-Touch CI/CD](https://shields.io)](https://github.com)
+[![License: GPL v2](https://shields.io)](https://gnu.org/licences/old-licences/gpl-2.0.html)
+[![Zero-Touch CI/CD](https://shields.io)](https://kartslinux.github.io/tutorial.html)
 
 **🌐 Language / Sprache / Nyelv:** [🇬🇧 English](#-english) | [🇩🇪 Deutsch](#-deutsch) | [🇭🇺 Magyar](#-magyar)
 
@@ -16,7 +16,7 @@
 
 **KArt's Linux** provides pre-compiled, security-hardened, and workload-optimized Linux kernels alongside ready-to-boot Virtual Machine and Raspberry Pi images—built 100% automatically from unmodified, PGP-verified upstream `kernel.org` sources.
 
-👉 **Browse & Download Everything:** **[https://kartslinux.github.io](https://kartslinux.github.io)**
+👉 **Browse & Download Everything:** **[https://github.com/kartslinux/kartslinux.github.io/releases](https://github.com/kartslinux/kartslinux.github.io/releases)**
 
 ### 📦 Supported Formats & Architectures
 * **Linux Packages:** Debian/Ubuntu (`.deb`), RHEL/Fedora/Rocky (`.rpm`), Arch Linux/CachyOS/SteamOS (`.pkg.tar.zst`), and raw `vmlinuz` binaries (`x86_64`, `ARM64`, `RISC-V`).
@@ -29,7 +29,7 @@
 
 **KArt's Linux** bietet vorkompilierte, sicherheitsgehärtete und auf spezifische Workloads optimierte Linux-Kernel sowie sofort einsatzbereite VM- und Raspberry-Pi-Images – 100 % automatisiert aus unveränderten, PGP-verifizierten `kernel.org`-Quellen erstellt.
 
-👉 **Alle Downloads & Katalog:** **[https://kartslinux.github.io](https://kartslinux.github.io)**
+👉 **Alle Downloads & Katalog:** **[https://github.com/kartslinux/kartslinux.github.io/releases](https://github.com/kartslinux/kartslinux.github.io/releases)**
 
 ### 📦 Unterstützte Formate & Architekturen
 * **Linux-Pakete:** Debian/Ubuntu (`.deb`), RHEL/Fedora/Rocky (`.rpm`), Arch Linux/CachyOS/SteamOS (`.pkg.tar.zst`) sowie rohe `vmlinuz`-Binärdateien (`x86_64`, `ARM64`, `RISC-V`).
@@ -42,7 +42,7 @@
 
 A **KArt's Linux** előre lefordított, biztonsági szempontból megerősített és célzott munkaterhelésekre optimalizált Linux kerneleket, valamint azonnal indítható virtuális gép és Raspberry Pi lemezképeket kínál — 100%-ban automatizáltan, PGP-hitelesített `kernel.org` forrásokból.
 
-👉 **Teljes katalógus és letöltések:** **[https://kartslinux.github.io](https://kartslinux.github.io)**
+👉 **Teljes katalógus és letöltések:** **[https://github.com/kartslinux/kartslinux.github.io/releases](https://github.com/kartslinux/kartslinux.github.io/releases)**
 
 ### 📦 Támogatott formátumok és architektúrák
 * **Linux csomagok:** Debian/Ubuntu (`.deb`), RHEL/Fedora/Rocky (`.rpm`), Arch Linux/CachyOS/SteamOS (`.pkg.tar.zst`) és nyers `vmlinuz` binárisok (`x86_64`, `ARM64`, `RISC-V`).
