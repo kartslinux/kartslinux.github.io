@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="tux.png?v=2">
-  <link rel="stylesheet" href="style.css?v=1.5">
+  <link rel="stylesheet" href="style.css?v=1.6">
   <link rel="stylesheet" href="responsive.css?v=1.0">
   <script type="application/ld+json">
   {
@@ -169,7 +169,8 @@
 
     document.addEventListener("DOMContentLoaded", async () => {
       const panels = document.querySelectorAll('.info-panel[data-tag]');
-      if (!panels.length) return;
+      const ftpLinks = document.querySelectorAll('.ftp-file');
+      if (!panels.length && !ftpLinks.length) return;
       try {
         const host = "api." + "github.com";
         const u = "kartslinux";
@@ -187,6 +188,16 @@
               return `<li><a href="${a.browser_download_url}" style="color:#2b6cb0;text-decoration:none"><code>${a.name}</code></a> <strong style="white-space:nowrap">(${sz})</strong></li>`;
             }).join('');
             panel.insertAdjacentHTML('beforeend', `<hr style="border:0;border-top:1px solid #e2e8f0;margin:8px 0"><strong>Downloads:</strong><ul style="margin:4px 0 0 18px;padding:0;font-size:0.8rem">${items}</ul>`);
+          }
+        });
+
+        const byUrl = {};
+        releases.forEach(r => (r.assets || []).forEach(a => { byUrl[a.browser_download_url] = a.size; }));
+        ftpLinks.forEach(lnk => {
+          const szBytes = byUrl[lnk.getAttribute('href')];
+          if (szBytes) {
+            const sz = szBytes >= 1048576 ? (szBytes / 1048576).toFixed(2) + ' MB' : (szBytes / 1024).toFixed(1) + ' KB';
+            lnk.insertAdjacentHTML('afterend', `<span class="ftp-size">${sz}</span>`);
           }
         });
       } catch (e) {}

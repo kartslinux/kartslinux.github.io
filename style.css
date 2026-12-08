@@ -173,7 +173,7 @@ body.dark .warn-box { background: #2d161c; border-color: #9b2c2c; border-left-co
 .code-menu { position: relative; display: inline-block; }
 .code-link { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 4px; }
 .code-link:hover { color: #1a365d; }
-.ftp-panel { display: none; position: absolute; left: 0; top: 100%; width: 340px; max-width: 85vw; background: #f8fafc; color: #1a202c; border: 1px solid #90cdf4; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); z-index: 160; font-family: monospace; font-size: 0.82rem; font-weight: 400; text-align: left; overflow: hidden; }
+.ftp-panel { display: none; position: absolute; left: 0; top: 100%; width: 390px; max-width: 85vw; background: #f8fafc; color: #1a202c; border: 1px solid #90cdf4; border-radius: 8px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); z-index: 160; font-family: monospace; font-size: 0.82rem; font-weight: 400; text-align: left; overflow: hidden; }
 .code-menu:hover .ftp-panel, .code-menu.open .ftp-panel { display: block; }
 tbody tr:nth-last-child(-n+4) .ftp-panel { bottom: 100%; top: auto; }
 .ftp-hdr { background: #1a365d; color: #fff; padding: 7px 10px; font-weight: 700; font-size: 0.78rem; }
@@ -196,3 +196,6 @@ body.dark .ftp-copy { background: #1e293b; border-color: #475569; color: #e2e8f0
 @media (max-width: 768px) {
   .ftp-panel { position: static; width: 100%; margin-top: 6px; }
 }
+
+.ftp-size { margin-left: auto; margin-right: 6px; color: #64748b; font-size: 0.76rem; white-space: nowrap; }
+body.dark .ftp-size { color: #94a3b8; }
