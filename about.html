@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="tux.png?v=2">
-  <link rel="stylesheet" href="style.css?v=1.4">
+  <link rel="stylesheet" href="style.css?v=1.5">
   <link rel="stylesheet" href="responsive.css?v=1.0">
   <script type="application/ld+json">
   {
@@ -135,6 +135,13 @@
     }
     updateThemeBtn();
 
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = '✅';
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      });
+    }
     function copyCrypto(elemId, btn) {
       const addr = document.getElementById(elemId).textContent.trim();
       navigator.clipboard.writeText(addr).then(() => {
@@ -150,14 +157,19 @@
 
     document.addEventListener("click", (e) => {
       const dd = e.target.closest(".dropdown");
+      const cm = e.target.closest(".code-menu");
       const mi = e.target.closest(".more-info");
       document.querySelectorAll(".dropdown.open").forEach(el => { if (el !== dd) el.classList.remove("open"); });
+      document.querySelectorAll(".code-menu.open").forEach(el => { if (el !== cm) el.classList.remove("open"); });
       document.querySelectorAll(".more-info.open").forEach(el => { if (el !== mi) el.classList.remove("open"); });
       if (dd && e.target.closest(".badge")) dd.classList.toggle("open");
+      if (cm && e.target.closest(".code-link")) cm.classList.toggle("open");
       if (mi && e.target.closest(".info-badge")) mi.classList.toggle("open");
     });
 
     document.addEventListener("DOMContentLoaded", async () => {
+      const panels = document.querySelectorAll('.info-panel[data-tag]');
+      if (!panels.length) return;
       try {
         const host = "api." + "github.com";
         const u = "kartslinux";
