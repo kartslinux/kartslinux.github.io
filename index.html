@@ -226,12 +226,18 @@
         });
 
         const byUrl = {};
-        releases.forEach(r => (r.assets || []).forEach(a => { byUrl[a.browser_download_url] = a.size; }));
+        releases.forEach(r => (r.assets || []).forEach(a => {
+          byUrl[a.browser_download_url] = { size: a.size, sha: (a.digest || '').replace(/^sha256:/, '') };
+        }));
         ftpLinks.forEach(lnk => {
-          const szBytes = byUrl[lnk.getAttribute('href')];
-          if (szBytes) {
-            const sz = szBytes >= 1048576 ? (szBytes / 1048576).toFixed(2) + ' MB' : (szBytes / 1024).toFixed(1) + ' KB';
+          const meta = byUrl[lnk.getAttribute('href')];
+          if (meta) {
+            const sz = meta.size >= 1048576 ? (meta.size / 1048576).toFixed(2) + ' MB' : (meta.size / 1024).toFixed(1) + ' KB';
             lnk.insertAdjacentHTML('afterend', `<span class="ftp-size">${sz}</span>`);
+            if (meta.sha) {
+              const row = lnk.closest('.ftp-row');
+              if (row) row.insertAdjacentHTML('beforeend', `<button type="button" class="ftp-copy" onclick="copyText('${meta.sha}', this)" title="Copy SHA256: ${meta.sha}">🔒</button>`);
+            }
           }
         });
       } catch (e) {}
