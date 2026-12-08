@@ -3,7 +3,7 @@
 # <img src="https://kartslinux.github.io/tux.png" width="34" style="vertical-align:-6px"> KArt's Linux – Custom Security-Hardened & High-Performance Linux Kernels
 
 [![Website](https://shields.io)](https://kartslinux.github.io)
-[![License: GPL v2](https://shields.io)](https://gnu.org/licences/old-licences/gpl-2.0.html)
+[![License: GPL v2](https://shields.io)](https://gnu.org/licenses/old-licenses/gpl-2.0.html)
 [![Zero-Touch CI/CD](https://shields.io)](https://kartslinux.github.io/tutorial.html)
 
 **🌐 Language / Sprache / Nyelv:** [🇬🇧 English](#-english) | [🇩🇪 Deutsch](#-deutsch) | [🇭🇺 Magyar](#-magyar)
