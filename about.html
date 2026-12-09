@@ -76,27 +76,32 @@
 
 <div class="box" id="feedback" style="border-left-color:#805ad5">
   <h2>💬 Community Feedback &amp; Hardware Reports</h2>
-  <p style="margin-bottom:14px">
-    Tested a <strong>KArt's Linux</strong> kernel or VM image on your hardware? Share your benchmark results, device compatibility reports, or suggestions using your GitHub account below.
+  <p style="margin-bottom:10px">
+    Tested a <strong>KArt's Linux</strong> kernel or VM image on your hardware? Leave a quick emoji reaction or share your benchmark results, device compatibility reports, and suggestions using your GitHub account below.
   </p>
-  <div id="giscus-container">
-    <script src="https://giscus.app/client.js"
-            data-repo="kartslinux/kartslinux.github.io"
-            data-repo-id="R_kgDOV8FfSA"
-            data-category="General"
-            data-category-id="DIC_kwDOV8FfSM4DNDRJ"
-            data-mapping="pathname"
-            data-strict="0"
-            data-reactions-enabled="0"
-            data-emit-metadata="0"
-            data-input-position="top"
-            data-theme="preferred_color_scheme"
-            data-lang="en"
-            data-loading="lazy"
-            crossorigin="anonymous"
-            async>
-    </script>
-  </div>
+  <div id="giscus-container"></div>
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem("karts-theme") === "dark" ? "dark" : "light";
+      const s = document.createElement("script");
+      s.src = "https://giscus.app/client.js";
+      s.setAttribute("data-repo", "kartslinux/kartslinux.github.io");
+      s.setAttribute("data-repo-id", "R_kgDOV8FfSA");
+      s.setAttribute("data-category", "General");
+      s.setAttribute("data-category-id", "DIC_kwDOV8FfSM4DNDRJ");
+      s.setAttribute("data-mapping", "pathname");
+      s.setAttribute("data-strict", "0");
+      s.setAttribute("data-reactions-enabled", "1");
+      s.setAttribute("data-emit-metadata", "0");
+      s.setAttribute("data-input-position", "top");
+      s.setAttribute("data-theme", savedTheme);
+      s.setAttribute("data-lang", "en");
+      s.setAttribute("data-loading", "lazy");
+      s.crossOrigin = "anonymous";
+      s.async = true;
+      document.getElementById("giscus-container").appendChild(s);
+    })();
+  </script>
 </div>
 
 <div class="box" id="donate" style="border-left-color:#38a169">
