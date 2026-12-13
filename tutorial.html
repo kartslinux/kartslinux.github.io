@@ -55,18 +55,23 @@
   </main>
 
   <section>
-    
-<div class="box" id="repo-setup" style="border-left-color:#3182ce">
+    <div class="box" id="repo-setup" style="border-left-color:#3182ce">
   <h2>🔄 Automatic Kernel Updates via Package Manager (DNF &amp; APT)</h2>
-  <p>Instead of manually downloading packages on every release, you can register the official <strong>KArt's Linux</strong> repository. Only verified, existing builds are published to each channel (<code>stable</code>, <code>mainline</code>, or specific <code>lts-X.Y</code> branches).</p>
+  <p style="margin-bottom:14px">Register the official <strong>KArt's Linux</strong> repository to query and update kernels directly. Only verified, existing builds are published to each channel (<code>stable</code>, <code>mainline</code>, or specific <code>lts-X.Y</code> branches).</p>
 
-  <h3>1. Check Your Current Kernel &amp; Channel</h3>
-  <p>Run this command to inspect your active kernel version before choosing a repository branch:</p>
-  <pre><code>uname -r</code></pre>
+  <details class="tut-acc">
+    <summary>1. Check Your Current Kernel &amp; Channel</summary>
+    <div class="tut-body">
+      <p>Run this command to inspect your active kernel version and profile suffix before selecting a repository branch:</p>
+      <pre><code>uname -r</code></pre>
+    </div>
+  </details>
 
-  <h3>2. Fedora / RHEL / Rocky / AlmaLinux (<code>dnf</code> Repository)</h3>
-  <p>Add the <strong>Stable</strong> channel repository in a single command (replace <code>stable</code> with <code>mainline</code> or e.g. <code>lts-6.18</code> if needed):</p>
-  <pre><code>sudo tee /etc/yum.repos.d/kartslinux.repo &lt;&lt; &apos;EOF&apos;
+  <details class="tut-acc">
+    <summary>2. Fedora / RHEL / Rocky / AlmaLinux (DNF Repository Setup)</summary>
+    <div class="tut-body">
+      <p>Add the <strong>Stable</strong> channel repository in a single command (replace <code>stable</code> with <code>mainline</code> or e.g. <code>lts-6.18</code> if needed):</p>
+      <pre><code>sudo tee /etc/yum.repos.d/kartslinux.repo &lt;&lt; 'EOF'
 [kartslinux-stable]
 name=KArt's Linux Kernel Repository (Stable)
 baseurl=https://kartslinux.github.io/repo/rpm/stable/
@@ -74,16 +79,26 @@ enabled=1
 gpgcheck=0
 EOF
 sudo dnf makecache</code></pre>
-  <p>Install or upgrade any KArt's Linux profile directly via <code>dnf</code> (example: Gaming 1000Hz kernel):</p>
-  <pre><code>sudo dnf install kernel-karts-dsk-gam</code></pre>
+      <p>Install or upgrade any KArt's Linux profile directly via <code>dnf</code> (example: 1000Hz Gaming kernel):</p>
+      <pre><code>sudo dnf install kernel-karts-dsk-gam</code></pre>
+    </div>
+  </details>
 
-  <h3>3. Debian / Ubuntu (<code>apt</code> Metadata &amp; One-Line Latest Installer)</h3>
-  <p>Register the <strong>KArt's Linux</strong> APT package index (<code>stable</code>, <code>mainline</code>, or <code>lts-6.18</code>) to query available builds:</p>
-  <pre><code>echo &quot;deb [trusted=yes] https://kartslinux.github.io/repo/apt stable main&quot; | sudo tee /etc/apt/sources.list.d/kartslinux.list
+  <details class="tut-acc">
+    <summary>3. Debian / Ubuntu (APT Index &amp; Versionless Latest Installer)</summary>
+    <div class="tut-body">
+      <p>Register the <strong>KArt's Linux</strong> APT package index (<code>stable</code>, <code>mainline</code>, or <code>lts-6.18</code>) to query available builds:</p>
+      <pre><code>echo "deb [trusted=yes] https://kartslinux.github.io/repo/apt stable main" | \
+  sudo tee /etc/apt/sources.list.d/kartslinux.list
 sudo apt update</code></pre>
-  <p>Because binary <code>.deb</code> assets are hosted on GitHub Releases CDN, install or upgrade any profile directly using its versionless <code>latest-stable</code> endpoint:</p>
-  <pre><code>wget -qO /tmp/karts-kernel.deb https://github.comkartslinux/kartslinux.github.io/releases/download/latest-stable/DSK-GAM-X86-image.deb &amp;&amp; sudo dpkg -i /tmp/karts-kernel.deb</code></pre>
+      <p>Install or upgrade any profile directly using its permanent versionless <code>latest-stable</code> CDN URL:</p>
+      <pre><code>wget -qO /tmp/karts-kernel.deb \
+  https://github.com/kartslinux/kartslinux.github.io/releases/download/latest-stable/DSK-GAM-X86-image.deb
+sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code></pre>
+    </div>
+  </details>
 </div>
+
 
 <div class="box" id="tutorial">
   <h2>📖 Installation &amp; Quickstart Tutorial</h2>
