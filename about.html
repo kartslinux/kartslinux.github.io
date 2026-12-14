@@ -249,6 +249,24 @@
         });
       } catch (e) {}
     });
+  
+    document.querySelectorAll('.tut-body pre, .code-box').forEach(box => {
+      if (box.querySelector('.cmd-copy-btn')) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cmd-copy-btn';
+      btn.textContent = '📋 Copy';
+      btn.onclick = () => {
+        const codeEl = box.querySelector('code') || box;
+        const text = codeEl.innerText.replace(/📋 Copy|✅ Copied!/g, '').trim();
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = '✅ Copied!';
+          setTimeout(() => { btn.textContent = '📋 Copy'; }, 1600);
+        });
+      };
+      box.appendChild(btn);
+    });
+
   </script>
 </body>
 </html>

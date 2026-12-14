@@ -204,3 +204,27 @@ body.dark .ftp-size { color: #94a3b8; }
 .hist-table-scroll { max-height: 340px; overflow-y: auto; border-radius: 0 0 10px 10px; }
 .hist-table-scroll thead th { position: sticky; top: 0; z-index: 10; }
 .news-scroll { max-height: 420px; overflow-y: auto; padding-right: 6px; }
+
+/* Parancsdobozok mobilos sortörése és egykattintásos Copy gomb */
+.tut-body pre, .code-box {
+  position: relative;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  padding-right: 78px !important;
+}
+.cmd-copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(43, 108, 176, 0.14);
+  color: inherit;
+  border: 1px solid rgba(43, 108, 176, 0.35);
+  border-radius: 5px;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.cmd-copy-btn:hover { background: #2b6cb0; color: #fff; }
