@@ -206,7 +206,7 @@ body.dark .ftp-size { color: #94a3b8; }
 .news-scroll { max-height: 420px; overflow-y: auto; padding-right: 6px; }
 
 /* Parancsdobozok mobilos sortörése és egykattintásos Copy gomb */
-.tut-body pre, .code-box {
+.tut-body pre, .code-box, .cmd-box, details pre {
   position: relative;
   white-space: pre-wrap;
   word-break: break-word;
