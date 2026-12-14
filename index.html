@@ -252,7 +252,7 @@
       } catch (e) {}
     });
   
-    document.querySelectorAll('.tut-body pre, .code-box, .cmd-box, details pre').forEach(box => {
+    document.querySelectorAll('.box pre, .tut-body pre, .code-box, .cmd-box, details pre').forEach(box => {
       if (box.querySelector('.cmd-copy-btn')) return;
       const btn = document.createElement('button');
       btn.type = 'button';
