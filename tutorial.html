@@ -59,7 +59,7 @@
   <h2>🔄 Automatic Kernel Updates via Package Manager (DNF &amp; APT)</h2>
   <p style="margin-bottom:14px">Register the official <strong>KArt's Linux</strong> repository to query and update kernels directly. Only verified, existing builds are published to each channel (<code>stable</code>, <code>mainline</code>, or specific <code>lts-X.Y</code> branches).</p>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="check-your-current-kernel-amp-channel">
     <summary>1. Check Your Current Kernel &amp; Channel</summary>
     <div class="tut-body">
       <p>Run this command to inspect your active kernel version and profile suffix before selecting a repository branch:</p>
@@ -67,7 +67,7 @@
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="fedora-rhel-rocky-almalinux-dnf-repository-setup">
     <summary>2. Fedora / RHEL / Rocky / AlmaLinux (DNF Repository Setup)</summary>
     <div class="tut-body">
       <p>Add the <strong>Stable</strong> channel repository in a single command (replace <code>stable</code> with <code>mainline</code> or e.g. <code>lts-6.18</code> if needed):</p>
@@ -84,7 +84,7 @@ sudo dnf makecache</code></pre>
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="debian-ubuntu-apt-index-amp-versionless-latest-i">
     <summary>3. Debian / Ubuntu (APT Index &amp; Versionless Latest Installer)</summary>
     <div class="tut-body">
       <p>Register the <strong>KArt's Linux</strong> APT package index (<code>stable</code>, <code>mainline</code>, or <code>lts-6.18</code>) to query available builds:</p>
@@ -103,7 +103,7 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
 <div class="box" id="tutorial">
   <h2>📖 Installation &amp; Quickstart Tutorial</h2>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="recommended-vm-hardware-allocation-amp-target-au">
     <summary>0. Recommended VM Hardware Allocation &amp; Target Audience</summary>
     <div class="tut-body">
       <ul>
@@ -113,7 +113,7 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="installing-kernel-packages-on-linux">
     <summary>1. Installing Kernel Packages on Linux</summary>
     <div class="tut-body">
       <ul>
@@ -129,7 +129,7 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="running-pre-installed-vm-images-linux-amp-window">
     <summary>2. Running Pre-Installed VM Images (Linux &amp; Windows)</summary>
     <div class="tut-body">
       <ul>
@@ -149,7 +149,7 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="vm-first-boot-checklist-amp-account-hardening-pa">
     <summary><span>3. VM First-Boot Checklist &amp; Account Hardening <span class="imp-warn">- particularly important!</span></span></summary>
     <div class="tut-body">
       <ul>
@@ -166,7 +166,7 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="adding-virtual-memory-swap-file-or-dedicated-swa">
     <summary>4. Adding Virtual Memory (Swap File or Dedicated Swap Disk)</summary>
     <div class="tut-body">
       <ul>
@@ -181,7 +181,7 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
     </div>
   </details>
 
-  <details class="tut-acc">
+  <details class="tut-acc" id="zero-touch-automated-build-guarantee">
     <summary>🔒 Zero-Touch Automated Build Guarantee</summary>
     <div class="tut-body">
       <p style="margin:0">All KArt's Linux kernels and VM images are compiled and packaged 100% automatically by open GitHub Actions pipelines directly from PGP-verified upstream <code>kernel.org</code> sources and official Debian repositories—with <strong>zero manual human intervention</strong>, eliminating supply-chain tampering risks.</p>
@@ -311,6 +311,37 @@ sudo dpkg -i /tmp/karts-kernel.deb &amp;&amp; rm -f /tmp/karts-kernel.deb</code>
         });
       };
       box.appendChild(btn);
+    });
+
+  
+    function openTargetAccordion() {
+      if (!location.hash) return;
+      const target = document.querySelector(location.hash);
+      if (target && target.tagName === 'DETAILS') {
+        target.open = true;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    openTargetAccordion();
+    window.addEventListener('hashchange', openTargetAccordion);
+
+    document.querySelectorAll('details.tut-acc[id] > summary').forEach(sum => {
+      const det = sum.parentElement;
+      const a = document.createElement('a');
+      a.href = '#' + det.id;
+      a.title = 'Copy direct link to this section';
+      a.textContent = ' 🔗';
+      a.style.cssText = 'text-decoration:none;opacity:0.55;font-size:0.85em;margin-left:6px;';
+      a.onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const url = location.origin + location.pathname + '#' + det.id;
+        history.replaceState(null, '', '#' + det.id);
+        navigator.clipboard.writeText(url);
+        a.textContent = ' ✅';
+        setTimeout(() => { a.textContent = ' 🔗'; }, 1400);
+      };
+      sum.appendChild(a);
     });
 
   </script>

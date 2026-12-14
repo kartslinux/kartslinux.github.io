@@ -251,6 +251,37 @@
       box.appendChild(btn);
     });
 
+  
+    function openTargetAccordion() {
+      if (!location.hash) return;
+      const target = document.querySelector(location.hash);
+      if (target && target.tagName === 'DETAILS') {
+        target.open = true;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    openTargetAccordion();
+    window.addEventListener('hashchange', openTargetAccordion);
+
+    document.querySelectorAll('details.tut-acc[id] > summary').forEach(sum => {
+      const det = sum.parentElement;
+      const a = document.createElement('a');
+      a.href = '#' + det.id;
+      a.title = 'Copy direct link to this section';
+      a.textContent = ' 🔗';
+      a.style.cssText = 'text-decoration:none;opacity:0.55;font-size:0.85em;margin-left:6px;';
+      a.onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const url = location.origin + location.pathname + '#' + det.id;
+        history.replaceState(null, '', '#' + det.id);
+        navigator.clipboard.writeText(url);
+        a.textContent = ' ✅';
+        setTimeout(() => { a.textContent = ' 🔗'; }, 1400);
+      };
+      sum.appendChild(a);
+    });
+
   </script>
 </body>
 </html>
