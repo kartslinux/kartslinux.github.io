@@ -1,0 +1,197 @@
+Package: linux-headers-7.4.0-rc6-karts-tab-tch
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-TAB-TCH-X86/linux-headers-7.4.0-rc6-karts-tab-tch_7.4.0.rc6-1_amd64.deb
+Size: 10350630
+SHA256: a3ce78f20227ee4a4bcc19845c2013f6ed8862c939acf09877b8be3e4952cebf
+Description: KArt's Linux custom kernel (TAB-TCH-X86, mainline)
+
+Package: linux-image-7.4.0-rc6-karts-tab-tch
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-TAB-TCH-X86/linux-image-7.4.0-rc6-karts-tab-tch_7.4.0.rc6-1_amd64.deb
+Size: 12870658
+SHA256: a80c71a61fdb3c835d34f0beefcf05b36fe12a1420ab8458cf12f86dffeec91c
+Description: KArt's Linux custom kernel (TAB-TCH-X86, mainline)
+
+Package: linux-libc-dev
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-TAB-TCH-X86/linux-libc-dev_7.4.0.rc6-1_amd64.deb
+Size: 1584426
+SHA256: 3fca5c9887be946e513581bd1d2ff137cb636807c34e349bcf31c646cd092f27
+Description: KArt's Linux custom kernel (TAB-TCH-X86, mainline)
+
+Package: linux-headers-7.4.0-rc6-karts-stu-aud
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-STU-AUD-X86/linux-headers-7.4.0-rc6-karts-stu-aud_7.4.0.rc6-1_amd64.deb
+Size: 10348664
+SHA256: 2106721b4dfdda42d72d603352dd3fb5e6c5e2057fdca31f8e1feb50c4fa7d41
+Description: KArt's Linux custom kernel (STU-AUD-X86, mainline)
+
+Package: linux-image-7.4.0-rc6-karts-stu-aud
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-STU-AUD-X86/linux-image-7.4.0-rc6-karts-stu-aud_7.4.0.rc6-1_amd64.deb
+Size: 12577538
+SHA256: ceb7e3a26b65fd4c8567bc100985bb681efb9cb9e66cf4ecae8566bb77cbb44d
+Description: KArt's Linux custom kernel (STU-AUD-X86, mainline)
+
+Package: linux-libc-dev
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-STU-AUD-X86/linux-libc-dev_7.4.0.rc6-1_amd64.deb
+Size: 1584280
+SHA256: f89c2e24da87ae26014e65eeb4920d3b6ea649c591c948bee175dc6da7a0f32b
+Description: KArt's Linux custom kernel (STU-AUD-X86, mainline)
+
+Package: linux-headers-7.4.0-rc6-karts-hom-lab
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-HOM-LAB-X86/linux-headers-7.4.0-rc6-karts-hom-lab_7.4.0.rc6-1_amd64.deb
+Size: 10352048
+SHA256: 53cb48f3bff9558632b1668132fe34487d3c2b09b2c2e5f6527d3b01cf453f5a
+Description: KArt's Linux custom kernel (HOM-LAB-X86, mainline)
+
+Package: linux-image-7.4.0-rc6-karts-hom-lab
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-HOM-LAB-X86/linux-image-7.4.0-rc6-karts-hom-lab_7.4.0.rc6-1_amd64.deb
+Size: 13154456
+SHA256: 337ab4b77512a757600b50f5d864de7ce2bbcfea780bbb5d7ad656480b013c15
+Description: KArt's Linux custom kernel (HOM-LAB-X86, mainline)
+
+Package: linux-libc-dev
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-HOM-LAB-X86/linux-libc-dev_7.4.0.rc6-1_amd64.deb
+Size: 1584336
+SHA256: 4a58d1d54398c56d873cd944774fe2e12575454a023d26b96505e50d20b93e60
+Description: KArt's Linux custom kernel (HOM-LAB-X86, mainline)
+
+Package: linux-headers-7.4.0-rc6-karts-hnd-gam
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-HND-GAM-X86/linux-headers-7.4.0-rc6-karts-hnd-gam_7.4.0.rc6-1_amd64.deb
+Size: 10350422
+SHA256: 81dc2c70506d47a6a8dcde7420ada7918867a586c06531b777044bb0fc82a835
+Description: KArt's Linux custom kernel (HND-GAM-X86, mainline)
+
+Package: linux-image-7.4.0-rc6-karts-hnd-gam
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-HND-GAM-X86/linux-image-7.4.0-rc6-karts-hnd-gam_7.4.0.rc6-1_amd64.deb
+Size: 12878714
+SHA256: 6d82613e2cb4b4d23f5da7371203e2b2b4243c281073d0408764c6b3eb877a59
+Description: KArt's Linux custom kernel (HND-GAM-X86, mainline)
+
+Package: linux-libc-dev
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-HND-GAM-X86/linux-libc-dev_7.4.0.rc6-1_amd64.deb
+Size: 1584360
+SHA256: 513ea4fde839cef4fd42cd3281789dcad029a7a962f314121b677daf775f7134
+Description: KArt's Linux custom kernel (HND-GAM-X86, mainline)
+
+Package: linux-headers-7.4.0-rc6-karts-dsk-hom
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-DSK-HOM-X86/linux-headers-7.4.0-rc6-karts-dsk-hom_7.4.0.rc6-1_amd64.deb
+Size: 10349282
+SHA256: 9b15f43a0eddcd963d20401cee3c1c70c5c9372e2f446bc6bb6b975e81f73cb4
+Description: KArt's Linux custom kernel (DSK-HOM-X86, mainline)
+
+Package: linux-image-7.4.0-rc6-karts-dsk-hom
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-DSK-HOM-X86/linux-image-7.4.0-rc6-karts-dsk-hom_7.4.0.rc6-1_amd64.deb
+Size: 12745160
+SHA256: 274e74d0922846a96aaa38ee448d49eecce3dbfa3a3e6d52b1bde1ac044aa25a
+Description: KArt's Linux custom kernel (DSK-HOM-X86, mainline)
+
+Package: linux-libc-dev
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-DSK-HOM-X86/linux-libc-dev_7.4.0.rc6-1_amd64.deb
+Size: 1584242
+SHA256: 613e9de9d9c8ba65bf44c65ecfa1b011f7d27c0217bdc5bbef1865fa7e20eb35
+Description: KArt's Linux custom kernel (DSK-HOM-X86, mainline)
+
+Package: linux-headers-7.4.0-rc6-karts-dsk-gam
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-DSK-GAM-X86/linux-headers-7.4.0-rc6-karts-dsk-gam_7.4.0.rc6-1_amd64.deb
+Size: 10349286
+SHA256: 23ac3fe2706f5bcd4b339fc49b1e1e3d4270e890d5f7dcdec60b819e28da004b
+Description: KArt's Linux custom kernel (DSK-GAM-X86, mainline)
+
+Package: linux-image-7.4.0-rc6-karts-dsk-gam
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-DSK-GAM-X86/linux-image-7.4.0-rc6-karts-dsk-gam_7.4.0.rc6-1_amd64.deb
+Size: 12748442
+SHA256: 8e76f56577e136adef1ca0d25965b9524417f8565d2767914559a09b4fcea465
+Description: KArt's Linux custom kernel (DSK-GAM-X86, mainline)
+
+Package: linux-libc-dev
+Version: 7.4.0.rc6-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.4-rc6-DSK-GAM-X86/linux-libc-dev_7.4.0.rc6-1_amd64.deb
+Size: 1584184
+SHA256: 006a04d9bf9f5e171a1a680ca260ac2c53ab5825c2720df9620ae9ee38f4a4b2
+Description: KArt's Linux custom kernel (DSK-GAM-X86, mainline)

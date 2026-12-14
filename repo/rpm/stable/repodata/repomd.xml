@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repomd xmlns="http://duke.edu" xmlns:rpm="http://duke.edu">
+  <revision>1797250790</revision>
+  <data type="primary">
+    <checksum type="sha256">6f72e0c3985c7a600d85dfe624b113bb67ab6352886794de7d82a8b60a2af32f</checksum>
+    <open-checksum type="sha256">ac929b95b1d3b6481ab5015c17d969ab5234b2e096fd1b0dff36a28ca2791808</open-checksum>
+    <location href="repodata/primary.xml.gz"/>
+    <timestamp>1797250790</timestamp>
+    <size>2030</size>
+    <open-size>14620</open-size>
+  </data>
+</repomd>

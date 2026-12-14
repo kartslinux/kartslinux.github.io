@@ -1,0 +1,241 @@
+Package: linux-headers-7.3.8-karts-tab-tch
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-TAB-TCH-X86/linux-headers-7.3.8-karts-tab-tch_7.3.8-1_amd64.deb
+Size: 10232996
+SHA256: c99dc905de87cf41ea84f95980a9188275999e6119ff2b4ef5023da84cd9d871
+Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
+
+Package: linux-image-7.3.8-karts-tab-tch
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-TAB-TCH-X86/linux-image-7.3.8-karts-tab-tch_7.3.8-1_amd64.deb
+Size: 12787790
+SHA256: e4225d371e4b33e16be1315a92420d7585299596ee4c4113d0b7bd049b48e08c
+Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-TAB-TCH-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571234
+SHA256: 4f61fd47b3c577f923e4920b3f60ec97204a8bc56303845a7697b3348d27b445
+Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
+
+Package: linux-headers-7.3.8-karts-stu-aud
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-STU-AUD-X86/linux-headers-7.3.8-karts-stu-aud_7.3.8-1_amd64.deb
+Size: 10231784
+SHA256: 47b18b0cd1756a1d38183c7d0bf7ff6023f133c2d843ac372eeb31fc5516d319
+Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
+
+Package: linux-image-7.3.8-karts-stu-aud
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-STU-AUD-X86/linux-image-7.3.8-karts-stu-aud_7.3.8-1_amd64.deb
+Size: 12491378
+SHA256: 25fbe1c0b71ad81bdc55ba7099097b18b0b71392f1eb8ea3b23fac9aa8e838a6
+Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-STU-AUD-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571990
+SHA256: cd5f62a0ba3d6b04374a3f2fc92bff2384d07830017bc63a3193429295f5c8ca
+Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
+
+Package: linux-image-7.3.8-karts-srv-off
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-SRV-OFF-X86/linux-image-7.3.8-karts-srv-off_7.3.8-1_amd64.deb
+Size: 7167674
+SHA256: 7aeefb0faf7255100ae10a5213d7a701d87a42c81a066b8da55e7bdd7543a1d9
+Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-SRV-OFF-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571132
+SHA256: 59641b44ec925dae5233d45b5fddb679f194e88652e68ac3f7ee4c45fa11b130
+Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
+
+Package: linux-image-7.3.8-karts-srv-cld
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-SRV-CLD-X86/linux-image-7.3.8-karts-srv-cld_7.3.8-1_amd64.deb
+Size: 7146214
+SHA256: fad6f2869e9b65c99299dbecf3129ce86e41c59ee566ab0887e0cc9e4bc1ca2f
+Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-SRV-CLD-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571180
+SHA256: c4d5f6d3b14e05e2f8e6d4542da685633dedbc851f1f5086073e9ed584b6e420
+Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
+
+Package: linux-headers-7.3.8-karts-hom-lab
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-HOM-LAB-X86/linux-headers-7.3.8-karts-hom-lab_7.3.8-1_amd64.deb
+Size: 10233264
+SHA256: 9fff75a1e057b8f92c0e6eb1a151e4b789cc347b5b1455bab445b981f9175610
+Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
+
+Package: linux-image-7.3.8-karts-hom-lab
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-HOM-LAB-X86/linux-image-7.3.8-karts-hom-lab_7.3.8-1_amd64.deb
+Size: 13050874
+SHA256: e17fa9167d360468742c8ab46da11190cd3a6d1dce1c5a2ad633ecb6c8275932
+Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-HOM-LAB-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571314
+SHA256: 947764485491c860507ad9b0bfdc62df86ba0a0829d4206dc6dde7e05bcce396
+Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
+
+Package: linux-headers-7.3.8-karts-hnd-gam
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-HND-GAM-X86/linux-headers-7.3.8-karts-hnd-gam_7.3.8-1_amd64.deb
+Size: 10232552
+SHA256: 407852b8fa58ffb9daccd6ea74cfbcb91e61f8bec3761e111252d52070aca156
+Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
+
+Package: linux-image-7.3.8-karts-hnd-gam
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-HND-GAM-X86/linux-image-7.3.8-karts-hnd-gam_7.3.8-1_amd64.deb
+Size: 12786652
+SHA256: 489bbf784e1966743e19d38cb4643a059bea862f71efb508581c54b2c0799160
+Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-HND-GAM-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571016
+SHA256: ff5c15c4d33275ad73da1ce521088c6f3b764a0bd0d4f745b8fe1f056aa849b8
+Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
+
+Package: linux-headers-7.3.8-karts-dsk-hom
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-DSK-HOM-X86/linux-headers-7.3.8-karts-dsk-hom_7.3.8-1_amd64.deb
+Size: 10232548
+SHA256: 0eef111957d7abece04dcc2a5cb8d70af180d139e9955e57fb0944edc53e85ec
+Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
+
+Package: linux-image-7.3.8-karts-dsk-hom
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-DSK-HOM-X86/linux-image-7.3.8-karts-dsk-hom_7.3.8-1_amd64.deb
+Size: 12621262
+SHA256: 39e70afcb0cc2d48f1607a29447289aa07ec98d41f667bd3900df9699bd92e80
+Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-DSK-HOM-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571248
+SHA256: a9743d531c20545e78ee11b08abda545217f4cba00ecab6caa17c1fdb63a19b3
+Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
+
+Package: linux-headers-7.3.8-karts-dsk-gam
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-DSK-GAM-X86/linux-headers-7.3.8-karts-dsk-gam_7.3.8-1_amd64.deb
+Size: 10232400
+SHA256: e8f4dbac376fcba8ceb1166efaca6282c1c95747ad95fb8fab810678c818950a
+Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
+
+Package: linux-image-7.3.8-karts-dsk-gam
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-DSK-GAM-X86/linux-image-7.3.8-karts-dsk-gam_7.3.8-1_amd64.deb
+Size: 12635170
+SHA256: caada914f1d2b01f0d25a2a36c9ba7720227cf9903aefe33ac9f59e6cc6e3390
+Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
+
+Package: linux-libc-dev
+Version: 7.3.8-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: v7.3.8-DSK-GAM-X86/linux-libc-dev_7.3.8-1_amd64.deb
+Size: 1571392
+SHA256: 727c67f0b67a70de406419f20ef78540364ca1028c225266ebb83a6b04115abe
+Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
