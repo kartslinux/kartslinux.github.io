@@ -7,4 +7,4 @@ Components: main
 Description: Automated PGP-verified KArt's Linux Kernel Repository (stable)
 SHA256:
  b93f572637b5ad923e829f9f32f43e9b95e8740b9fb0c5e8fd820483869682ed 8343 main/binary-amd64/Packages
- 66920e3d60e6ea8690c769ecb834ef7e54d9208e6632be2f3db01b7808953861 1598 main/binary-amd64/Packages.gz
+ 718080aa16f3d24816d93cc242682d1bacb0d1bf81bc969350f6a838edd32a59 1598 main/binary-amd64/Packages.gz
