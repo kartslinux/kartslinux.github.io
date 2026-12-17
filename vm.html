@@ -60,7 +60,12 @@
     <thead>
       <tr><th>#</th><th>Catalog Code</th><th>Group</th><th>Profile</th><th>Arch</th><th>VM Image Downloads</th></tr>
     </thead>
-    <tbody></tbody>
+    <tbody>
+        <tr class="row-top">
+          <td rowspan="2" class="idx-cell">1</td><td class="code-cell">VM-WEB-DB</td><td>SERVER</td><td>WEB & DATABASE</td><td><code>x86_64 / amd64</code></td>
+          <td class="dl-cell"><span class="badge" style="background:#334155;color:#cbd5e1;cursor:default">⏳ Rebuild scheduled</span></td>
+        </tr>
+        <tr class="row-desc"><td colspan="5"><div class="desc-flex"><span>Ready-to-boot Debian Web & Database Appliance (Nginx, MariaDB, PostgreSQL, PHP-FPM, Redis) on SRV-CLD-X86 kernel.</span><div class="more-info"><span class="info-badge">ℹ️ More Info</span><div class="info-panel" data-tag="v7.3.8-VM-WEB-DB"><strong>System Requirements:</strong> Minimum 1 GB RAM (2 GB+ recommended for heavy databases), 1–2 vCPUs.<br><strong>Recommended For:</strong> Web developers, DevOps engineers, and sysadmins testing Nginx, PHP, MariaDB, PostgreSQL, or Redis stacks without manual setup.<br><strong>Pre-Installed Stack:</strong> Nginx web server, MariaDB, PostgreSQL, PHP-FPM, Redis cache, UFW firewall, and Fail2Ban.<br><strong>Kernel:</strong> Monolithic <code>SRV-CLD-X86</code> (<code>CONFIG_MODULES=n</code>) tuned for KVM/Proxmox/VMware.<br><strong>Credentials:</strong> Default login <code>karts</code> / <code>karts</code> (sudoers) or <code>root</code> / <code>karts</code> (must be replaced by the user on first boot).</div></div></div></td></tr></tbody>
   </table>
 </div>
 
