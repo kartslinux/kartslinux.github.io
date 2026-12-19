@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <repomd xmlns="http://duke.edu" xmlns:rpm="http://duke.edu">
-  <revision>1797629736</revision>
+  <revision>1797692346</revision>
   <data type="primary">
-    <checksum type="sha256">963141ee64ce06f765d24746d64db9410f0f2c216990d2d62f5adae9daf5dcf1</checksum>
-    <open-checksum type="sha256">488d551d4d327e34547352069e22dca0b30dee31044f657943d145ea55bf1069</open-checksum>
+    <checksum type="sha256">55645d4e2d6c07b5fdb3241f2f4be368adb9eeeabe4df7352b56d41b535d98c1</checksum>
+    <open-checksum type="sha256">1b6295c88b40b84d67832627235a67def85f030a1ca1fa411eb37277f4c75b71</open-checksum>
     <location href="repodata/primary.xml.gz"/>
-    <timestamp>1797629736</timestamp>
-    <size>1746</size>
-    <open-size>12212</open-size>
+    <timestamp>1797692346</timestamp>
+    <size>1345</size>
+    <open-size>8162</open-size>
   </data>
 </repomd>
