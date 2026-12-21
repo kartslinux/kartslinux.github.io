@@ -168,6 +168,30 @@
     </div>
   </div>
 </div>
+<style>
+  .donate-item.is-open .donate-panel { display: block !important; opacity: 1 !important; visibility: visible !important; }
+  .donate-item .info-badge { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+</style>
+<script>
+(function() {
+  document.querySelectorAll('.donate-item').forEach(function(item) {
+    var badge = item.querySelector('.info-badge');
+    if (!badge) return;
+    badge.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var wasOpen = item.classList.contains('is-open');
+      document.querySelectorAll('.donate-item.is-open').forEach(function(el) { el.classList.remove('is-open'); });
+      if (!wasOpen) item.classList.add('is-open');
+    });
+  });
+  document.addEventListener('click', function(e) {
+    if (!e.target.closest('.donate-item')) {
+      document.querySelectorAll('.donate-item.is-open').forEach(function(el) { el.classList.remove('is-open'); });
+    }
+  });
+})();
+</script>
 
 <div class="box disclaimer">
     <h2>⚖️ Legal Disclaimer</h2>
