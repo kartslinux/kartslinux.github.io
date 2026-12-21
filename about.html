@@ -185,6 +185,11 @@
       if (!wasOpen) item.classList.add('is-open');
     });
   });
+  document.querySelectorAll('.donate-direct-link').forEach(function(lnk) {
+    lnk.addEventListener('click', function(e) {
+      e.stopPropagation();
+    });
+  });
   document.addEventListener('click', function(e) {
     if (!e.target.closest('.donate-item')) {
       document.querySelectorAll('.donate-item.is-open').forEach(function(el) { el.classList.remove('is-open'); });
