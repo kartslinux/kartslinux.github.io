@@ -4,7 +4,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-TAB-TCH-X86/linux-headers-7.3.9-karts-tab-tch_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-headers-7.3.9-karts-tab-tch_7.3.9-1_amd64.deb
 Size: 9812772
 SHA256: cae02281609a31ab124060e1c3307ec77940ca57c7fec5841ecaf1755e45a520
 Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
@@ -15,7 +15,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-TAB-TCH-X86/linux-image-7.3.9-karts-tab-tch_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-tab-tch_7.3.9-1_amd64.deb
 Size: 12643792
 SHA256: d6ba3b359f9d029c7df5032cae5d19135cc3dc12ebbecbfd1991330c5f6945c2
 Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
@@ -26,7 +26,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-TAB-TCH-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521096
 SHA256: fda8d23351c07d4169f7b9c34b276a8c2d0bad5e15b32d03ed1ef084717079d1
 Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
@@ -37,7 +37,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-STU-AUD-X86/linux-headers-7.3.9-karts-stu-aud_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-headers-7.3.9-karts-stu-aud_7.3.9-1_amd64.deb
 Size: 9810552
 SHA256: dc94d9dba667a832fb71f87865b3bcc84e38e93334ff88ad425c91194336f19a
 Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
@@ -48,7 +48,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-STU-AUD-X86/linux-image-7.3.9-karts-stu-aud_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-stu-aud_7.3.9-1_amd64.deb
 Size: 12167080
 SHA256: 3c8ac0a6b76799168233c828c6ddeaf59bcb99ad95bcb1a6bbcb7d5f0b720133
 Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
@@ -59,7 +59,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-STU-AUD-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521060
 SHA256: c04302eae90ddcf7de44ffb1a56d11c693d00d344b5bc526cc3c623b07b6555e
 Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
@@ -70,7 +70,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-HND-GAM-X86/linux-headers-7.3.9-karts-hnd-gam_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-headers-7.3.9-karts-hnd-gam_7.3.9-1_amd64.deb
 Size: 9812504
 SHA256: dfb762e3a0e1138f3620d5edeb598b155971dc18a158d918ecd0c31a427355a9
 Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
@@ -81,7 +81,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-HND-GAM-X86/linux-image-7.3.9-karts-hnd-gam_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-hnd-gam_7.3.9-1_amd64.deb
 Size: 12426704
 SHA256: dddfe03cd0563e742c0b2277e6f4ac0b0277f3a3b55fbe3d1c8e103e4d4d9810
 Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
@@ -92,7 +92,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-HND-GAM-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521064
 SHA256: 8b5511f2fcc0eb08d8d58d48348e7415758838c085a795893f5d0eb4ad617d1f
 Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
@@ -103,7 +103,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-HOM-LAB-X86/linux-headers-7.3.9-karts-hom-lab_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-headers-7.3.9-karts-hom-lab_7.3.9-1_amd64.deb
 Size: 9813068
 SHA256: 82fe1eee5abcee7f81c625940cf0a421940324978de04b9ac44a5689b4808514
 Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
@@ -114,7 +114,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-HOM-LAB-X86/linux-image-7.3.9-karts-hom-lab_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-hom-lab_7.3.9-1_amd64.deb
 Size: 12683904
 SHA256: 7a38c502f66792829a322e2f2888850b5ab8cf2c4274642299d2231d4330a80b
 Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
@@ -125,7 +125,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-HOM-LAB-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1520988
 SHA256: 45e5a172eb9468cd07266fed759ef1e004f40bea51a2b4228bdccabf10ad8797
 Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
@@ -136,7 +136,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-DSK-HOM-X86/linux-headers-7.3.9-karts-dsk-hom_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-headers-7.3.9-karts-dsk-hom_7.3.9-1_amd64.deb
 Size: 9811496
 SHA256: 5cc4457d9e1d92f8b7fe314782be58b2229c515393e0cdf8a817bae2aae4409d
 Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
@@ -147,7 +147,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-DSK-HOM-X86/linux-image-7.3.9-karts-dsk-hom_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-dsk-hom_7.3.9-1_amd64.deb
 Size: 12524492
 SHA256: 81378146d27c76a7c719600df4cdc67b72f683add51b09fa6341cc1d85ad118c
 Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
@@ -158,7 +158,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-DSK-HOM-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521032
 SHA256: 6272f3d8e74cb548ca2fe9392236923365c37408636a0d81123070b17d5dbf1f
 Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
@@ -169,7 +169,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-DSK-GAM-X86/linux-headers-7.3.9-karts-dsk-gam_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-headers-7.3.9-karts-dsk-gam_7.3.9-1_amd64.deb
 Size: 9810928
 SHA256: b2c9655495e1c3681c04f35fb92cf18981546803a5b71d3a3bfe75a5ff3d36e0
 Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
@@ -180,7 +180,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-DSK-GAM-X86/linux-image-7.3.9-karts-dsk-gam_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-dsk-gam_7.3.9-1_amd64.deb
 Size: 12299672
 SHA256: e77f62f980e811b9f3d436636e69d47c6e8fcf30b1cab23b69b3eb4808b793f7
 Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
@@ -191,7 +191,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-DSK-GAM-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521060
 SHA256: 1f0c12a8723e8c88a87328c041b9257c18f86e25c513cf12fcddf282d262beaa
 Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
@@ -202,7 +202,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-SRV-OFF-X86/linux-image-7.3.9-karts-srv-off_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-srv-off_7.3.9-1_amd64.deb
 Size: 7087732
 SHA256: fe4fd273143d6f8234cbdb8bdafee20f0bd93acbf871d03fa87301c330a88386
 Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
@@ -213,7 +213,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-SRV-OFF-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521076
 SHA256: 72757890f43ed0615ae918aa22f21ff337063627c969bfe52385ce46925f42f0
 Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
@@ -224,7 +224,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-SRV-CLD-X86/linux-image-7.3.9-karts-srv-cld_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-image-7.3.9-karts-srv-cld_7.3.9-1_amd64.deb
 Size: 7097160
 SHA256: c3058ee83c42f8a6f6b15148f587fdaaa8c4f9fa8a08b07578b36f327fc8f9cc
 Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
@@ -235,7 +235,7 @@ Architecture: amd64
 Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
-Filename: v7.3.9-SRV-CLD-X86/linux-libc-dev_7.3.9-1_amd64.deb
+Filename: pool/stable/linux-libc-dev_7.3.9-1_amd64.deb
 Size: 1521036
 SHA256: 0eaafb355a74028991ac862df47b42b65d122df979313fd5deba8e16597a89d8
 Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
