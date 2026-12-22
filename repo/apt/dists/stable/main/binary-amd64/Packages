@@ -104,8 +104,8 @@ Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
 Filename: pool/stable/linux-headers-7.3.10-karts-dsk-hom_7.3.10-1_amd64.deb
-Size: 9813200
-SHA256: a17950cede2049a092856914efe95bd238e5e667bbbc55eea98b03e9aaa89a1d
+Size: 9805988
+SHA256: dc10db38324d302b8eb06e8b625f3304d4cfbaf51c1d4eca3e7fb7cf53d1885b
 Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
 
 Package: linux-image-7.3.10-karts-dsk-hom
@@ -115,8 +115,8 @@ Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
 Filename: pool/stable/linux-image-7.3.10-karts-dsk-hom_7.3.10-1_amd64.deb
-Size: 12566356
-SHA256: b1de382fd4b05789866d0feb218378b5e76a7ba963227d025cef6ca2dc298bc3
+Size: 12784772
+SHA256: 16d25a0146e12a3008d40ce7c70550a532b77916e55c065ef328be17614c98e4
 Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
 
 Package: linux-headers-7.3.10-karts-dsk-gam
