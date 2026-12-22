@@ -93,8 +93,8 @@ Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
 Filename: pool/stable/linux-image-7.3.10-karts-srv-off_7.3.10-1_amd64.deb
-Size: 7096656
-SHA256: b011e6d9e720032a0a52a415a29e8bc0c4343c49ca2d706142ae99dc4afbc607
+Size: 8709236
+SHA256: e661bd97c76289ec530a69973729a85ef8f499dd89fdd125347e03051bef14c0
 Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
 
 Package: linux-headers-7.3.10-karts-dsk-hom
