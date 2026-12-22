@@ -2,10 +2,10 @@ Origin: KArt's Linux
 Label: KArt's Linux (mainline)
 Suite: mainline
 Codename: mainline
-Date: Tue, 22 Dec 2026 11:00:01 GMT
+Date: Tue, 22 Dec 2026 11:19:43 GMT
 Architectures: amd64
 Components: main
 Description: Automated PGP-verified KArt's Linux Kernel Repository (mainline)
 SHA256:
  42d3e7fd07a5a29c4453916e308910d47ff782370543c5e41d39193c1a0d072e 7031 main/binary-amd64/Packages
- ed98efbf20921258255a250df09769f0a052040d67d0f9d127fa636057a957ca 1310 main/binary-amd64/Packages.gz
+ 8cd8654ae32f2cde7a3a789d6965488da5595d001addea8092a2cea3460168a1 1310 main/binary-amd64/Packages.gz
