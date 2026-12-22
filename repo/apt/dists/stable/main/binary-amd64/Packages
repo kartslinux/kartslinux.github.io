@@ -148,6 +148,6 @@ Maintainer: KArt's Linux <kartslinux@gmail.com>
 Section: kernel
 Priority: optional
 Filename: pool/stable/linux-image-7.3.10-karts-srv-cld_7.3.10-1_amd64.deb
-Size: 7084572
-SHA256: 5e4ccf0b745537496729f312f8b9fb4f453d0245a024b8a3d0929b6d6d618aca
+Size: 8716104
+SHA256: 9c1810eb410bea3e9027c984fb1f6cc82a69cb0dcab2c87ae8178e93e5b2781a
 Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
