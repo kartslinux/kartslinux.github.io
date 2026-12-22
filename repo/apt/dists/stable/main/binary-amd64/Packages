@@ -20,17 +20,6 @@ Size: 12543680
 SHA256: 63f229dc56c76393c677e305f5029a3dd3afbba2a51adc1a2d1c3e893aa58026
 Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
 
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521072
-SHA256: a3674449c0ad66608d05adfd0809c312533553c4888a273334f9593a547cefc2
-Description: KArt's Linux custom kernel (STU-AUD-X86, stable)
-
 Package: linux-headers-7.3.10-karts-hnd-gam
 Version: 7.3.10-1
 Architecture: amd64
@@ -51,17 +40,6 @@ Priority: optional
 Filename: pool/stable/linux-image-7.3.10-karts-hnd-gam_7.3.10-1_amd64.deb
 Size: 12675724
 SHA256: 02aa1b6868122cbbcba48644f7c928136e942eece97c7b65437a811d8365f232
-Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
-
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521244
-SHA256: 06d1d1b04b3a80a45f98cbcceebf3eaf47264851480ae0ada74bbd6cc1bb08d7
 Description: KArt's Linux custom kernel (HND-GAM-X86, stable)
 
 Package: linux-headers-7.3.10-karts-tab-tch
@@ -86,17 +64,6 @@ Size: 12893896
 SHA256: acc291eac69c4a4b6a039d39082ede5cae64a7697e8f8ec74ce1f9270162fef1
 Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
 
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521108
-SHA256: bbaf64c544cd3555e15003090bae6b918eefa85f95ee21bd805bb169f86607c9
-Description: KArt's Linux custom kernel (TAB-TCH-X86, stable)
-
 Package: linux-headers-7.3.10-karts-hom-lab
 Version: 7.3.10-1
 Architecture: amd64
@@ -119,17 +86,6 @@ Size: 12961944
 SHA256: b665d9432bdbdfc4de24e5edc2e6bffa8bf64afb99be20d8d6ce4874e5a86720
 Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
 
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521092
-SHA256: fa1076db551853a13d803aa9d11eb7c2c96272ff73e1fcaaf303722b8e4ceb0e
-Description: KArt's Linux custom kernel (HOM-LAB-X86, stable)
-
 Package: linux-image-7.3.10-karts-srv-off
 Version: 7.3.10-1
 Architecture: amd64
@@ -139,17 +95,6 @@ Priority: optional
 Filename: pool/stable/linux-image-7.3.10-karts-srv-off_7.3.10-1_amd64.deb
 Size: 7096656
 SHA256: b011e6d9e720032a0a52a415a29e8bc0c4343c49ca2d706142ae99dc4afbc607
-Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
-
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521024
-SHA256: e0c3d09b2935dddb1a6c17ca40dede86ca7c25fd36012833ef0ddb88cec478c4
 Description: KArt's Linux custom kernel (SRV-OFF-X86, stable)
 
 Package: linux-headers-7.3.10-karts-dsk-hom
@@ -174,17 +119,6 @@ Size: 12566356
 SHA256: b1de382fd4b05789866d0feb218378b5e76a7ba963227d025cef6ca2dc298bc3
 Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
 
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521052
-SHA256: d538c1876a0ff343608b99208aa826e0617f897290661ab371c5459444fdc306
-Description: KArt's Linux custom kernel (DSK-HOM-X86, stable)
-
 Package: linux-headers-7.3.10-karts-dsk-gam
 Version: 7.3.10-1
 Architecture: amd64
@@ -207,17 +141,6 @@ Size: 12293496
 SHA256: b2a9accf8dbc73f50a1e8b423337f7b7df375167a1c4828ba60b611bb9208431
 Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
 
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521008
-SHA256: 4721abfbf3ff09ac2dfead32f33815d69ec464ad733e423b516f102aef66e7e9
-Description: KArt's Linux custom kernel (DSK-GAM-X86, stable)
-
 Package: linux-image-7.3.10-karts-srv-cld
 Version: 7.3.10-1
 Architecture: amd64
@@ -227,15 +150,4 @@ Priority: optional
 Filename: pool/stable/linux-image-7.3.10-karts-srv-cld_7.3.10-1_amd64.deb
 Size: 7084572
 SHA256: 5e4ccf0b745537496729f312f8b9fb4f453d0245a024b8a3d0929b6d6d618aca
-Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
-
-Package: linux-libc-dev
-Version: 7.3.10-1
-Architecture: amd64
-Maintainer: KArt's Linux <kartslinux@gmail.com>
-Section: kernel
-Priority: optional
-Filename: pool/stable/linux-libc-dev_7.3.10-1_amd64.deb
-Size: 1521124
-SHA256: 0d596eda350220c28ca9566c5156438a4beb4490b19bc9d2995fe5c9343370e0
 Description: KArt's Linux custom kernel (SRV-CLD-X86, stable)
