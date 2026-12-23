@@ -1,3 +1,25 @@
+Package: linux-headers-7.3.10-karts-ai-gpu
+Version: 7.3.10-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/stable/linux-headers-7.3.10-karts-ai-gpu_7.3.10-1_amd64.deb
+Size: 9801844
+SHA256: 629c847641d5fd9b2a98b74f0d2b1a52071ab218f935e2cde8855cae338b25fa
+Description: KArt's Linux custom kernel (AI-GPU-X86, stable)
+
+Package: linux-image-7.3.10-karts-ai-gpu
+Version: 7.3.10-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/stable/linux-image-7.3.10-karts-ai-gpu_7.3.10-1_amd64.deb
+Size: 16339424
+SHA256: fd0cb97a534121ae8068a8d1f14f67024778c7b1f859f211ec22ccfc158cbcbb
+Description: KArt's Linux custom kernel (AI-GPU-X86, stable)
+
 Package: linux-headers-7.3.10-karts-stu-aud
 Version: 7.3.10-1
 Architecture: amd64
