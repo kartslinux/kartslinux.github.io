@@ -1,3 +1,25 @@
+Package: linux-headers-7.3.10-karts-sec-cry
+Version: 7.3.10-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/stable/linux-headers-7.3.10-karts-sec-cry_7.3.10-1_amd64.deb
+Size: 9800792
+SHA256: de53181e039150a8373bc35c85747caa6fd33dd4e47ef48a03394d164e32b463
+Description: KArt's Linux custom kernel (SEC-CRY-X86, stable)
+
+Package: linux-image-7.3.10-karts-sec-cry
+Version: 7.3.10-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/stable/linux-image-7.3.10-karts-sec-cry_7.3.10-1_amd64.deb
+Size: 11948588
+SHA256: b19bdc4681c04e7981448997f925c8339da378fd4722e8d912c76d2eb5502c88
+Description: KArt's Linux custom kernel (SEC-CRY-X86, stable)
+
 Package: linux-headers-7.3.10-karts-ai-gpu
 Version: 7.3.10-1
 Architecture: amd64
