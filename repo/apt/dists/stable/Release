@@ -2,10 +2,10 @@ Origin: KArt's Linux
 Label: KArt's Linux (stable)
 Suite: stable
 Codename: stable
-Date: Tue, 29 Dec 2026 14:16:23 GMT
+Date: Tue, 29 Dec 2026 14:37:20 GMT
 Architectures: amd64
 Components: main
 Description: Automated PGP-verified KArt's Linux Kernel Repository (stable)
 SHA256:
  d9fa956c97c5db32e3d356857c4338356c8ac20fe32aee31f3f7dc561f63ebc6 7007 main/binary-amd64/Packages
- 25d1e82ea451917841239563e5e535b98146b1521ecfe09b62a1042c67cbbf82 1378 main/binary-amd64/Packages.gz
+ e2f0aabe7d71fa2c0bd0029c91d6fab51f2fef8ca2b83b871a9fa23e07e8a8db 1378 main/binary-amd64/Packages.gz
