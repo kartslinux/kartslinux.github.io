@@ -27,6 +27,24 @@
     "license": "https://gnu.org",
     "description": "Pre-installed Debian Virtual Machine images (.qcow2, .vmdk, .vdi.zst) and Raspberry Pi SD images (.img.xz)."
   }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const sp = new URLSearchParams(location.search);
+      const prof = sp.get("profile");
+      const view = sp.get("view");
+      if (view === "configs") {
+        const drw = document.querySelector(".cfg-matrix-drawer");
+        if (drw) { drw.style.display = "block"; syncNavState(["Cross-Reference"], null); }
+      } else if (prof) {
+        if (view === "info") {
+          const pnl = Array.from(document.querySelectorAll(".info-panel[data-tag]")).find(p => (p.getAttribute("data-tag") || "").endsWith("-" + prof));
+          if (pnl && pnl.parentElement) { pnl.parentElement.classList.add("open"); syncNavState(["More info", prof], null); }
+        } else {
+          const lnk = Array.from(document.querySelectorAll(".code-menu .code-link")).find(a => a.textContent.trim() === prof);
+          if (lnk && lnk.parentElement) { lnk.parentElement.classList.add("open"); syncNavState([prof], null); }
+        }
+      }
+    });
   </script>
   <meta name="msvalidate.01" content="4285B56E05206BF6E633BDC4410D2ECA">
 </head>
@@ -44,6 +62,8 @@
   <nav class="tabs">
     <a class="tab-btn " href="index.html">🟢 Stable Release</a>
     <a class="tab-btn " href="mainline.html">🧪 Mainline (RC / Dev)</a>
+    <a class="tab-btn " href="longterm1.html">🛡️ Longterm 6.18</a>
+    <a class="tab-btn " href="longterm2.html">🛡️ Longterm 6.12</a>
     <a class="tab-btn active" href="vm.html">💿 VM Images</a>
     <a class="tab-btn " href="release_history.html">📜 Release History</a>
     <a class="tab-btn " href="tutorial.html">📖 Tutorial</a>
@@ -244,17 +264,22 @@
     const curYear = new Date().getFullYear();
     document.getElementById('copyright-year').textContent = curYear > startYear ? `${startYear} - ${curYear}` : `${startYear}`;
 
-    function setKartsBreadcrumb(extraParts) {
+    function syncNavState(extraParts, urlTarget) {
       const bc = document.getElementById('karts-breadcrumb');
-      if (!bc) return;
-      const baseHtml = bc.getAttribute('data-base') || bc.innerHTML;
-      if (!bc.getAttribute('data-base')) bc.setAttribute('data-base', baseHtml);
-      if (!extraParts || extraParts.length === 0) {
-        bc.innerHTML = baseHtml;
-      } else {
-        bc.innerHTML = baseHtml + extraParts.map(p => ' <span>/</span> <strong>' + p + '</strong>').join('');
+      if (bc) {
+        const baseHtml = bc.getAttribute('data-base') || bc.innerHTML;
+        if (!bc.getAttribute('data-base')) bc.setAttribute('data-base', baseHtml);
+        if (!extraParts || extraParts.length === 0) {
+          bc.innerHTML = baseHtml;
+        } else {
+          bc.innerHTML = baseHtml + extraParts.map(p => ' <span>/</span> <strong>' + p + '</strong>').join('');
+        }
+      }
+      if (urlTarget && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', urlTarget);
       }
     }
+    function setKartsBreadcrumb(extraParts) { syncNavState(extraParts, null); }
 
     document.addEventListener("click", (e) => {
       const dd = e.target.closest(".dropdown");
@@ -282,21 +307,21 @@
       if (openMi) {
         const tag = openMi.getAttribute("data-tag") || "";
         const code = tag.replace(/^v[^-]+-/, "");
-        setKartsBreadcrumb(["More info", code]);
+        syncNavState(["More info", code], "?profile=" + encodeURIComponent(code) + "&view=info");
       } else if (openCm) {
         const codeTxt = (openCm.querySelector(".code-link")?.textContent || "").trim();
-        setKartsBreadcrumb([codeTxt]);
+        syncNavState([codeTxt], "?profile=" + encodeURIComponent(codeTxt));
       } else if (openCfg) {
-        setKartsBreadcrumb(["Cross-Reference"]);
+        syncNavState(["Cross-Reference"], "?view=configs");
       } else {
-        setKartsBreadcrumb([]);
+        syncNavState([], location.pathname);
       }
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         document.querySelectorAll(".cfg-matrix-drawer").forEach(el => { el.style.display = "none"; });
         document.querySelectorAll(".dropdown.open, .code-menu.open, .more-info.open").forEach(el => el.classList.remove("open"));
-        setKartsBreadcrumb([]);
+        syncNavState([], location.pathname);
       }
     });
 

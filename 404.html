@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting – KArt's Linux</title>
+  <meta name="description" content="Automatic redirect to the active KArt's Linux kernel profile or channel.">
+  <meta name="keywords" content="KArt's Linux, kernel redirect">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kartslinux.github.io/">
+  <meta property="og:title" content="Redirecting – KArt's Linux">
+  <meta property="og:description" content="Automatic redirect to the active KArt's Linux kernel profile or channel.">
+  <meta property="og:url" content="https://kartslinux.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" href="tux.png?v=2">
+  <link rel="stylesheet" href="style.css?v=1.7">
+  <link rel="stylesheet" href="responsive.css?v=1.0">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "KArt's Linux Custom Kernel Catalog",
+    "operatingSystem": "Linux (x86_64, ARM64, RISC-V)",
+    "applicationCategory": "OperatingSystem",
+    "url": "https://kartslinux.github.io/",
+    "license": "https://gnu.org",
+    "description": "Automatic redirect to the active KArt's Linux kernel profile or channel."
+  }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const sp = new URLSearchParams(location.search);
+      const prof = sp.get("profile");
+      const view = sp.get("view");
+      if (view === "configs") {
+        const drw = document.querySelector(".cfg-matrix-drawer");
+        if (drw) { drw.style.display = "block"; syncNavState(["Cross-Reference"], null); }
+      } else if (prof) {
+        if (view === "info") {
+          const pnl = Array.from(document.querySelectorAll(".info-panel[data-tag]")).find(p => (p.getAttribute("data-tag") || "").endsWith("-" + prof));
+          if (pnl && pnl.parentElement) { pnl.parentElement.classList.add("open"); syncNavState(["More info", prof], null); }
+        } else {
+          const lnk = Array.from(document.querySelectorAll(".code-menu .code-link")).find(a => a.textContent.trim() === prof);
+          if (lnk && lnk.parentElement) { lnk.parentElement.classList.add("open"); syncNavState([prof], null); }
+        }
+      }
+    });
+  </script>
+  <meta name="msvalidate.01" content="4285B56E05206BF6E633BDC4410D2ECA">
+</head>
+<body>
+  <script>if (localStorage.getItem('karts-theme') === 'dark') document.body.classList.add('dark');</script>
+  <header>
+    <a href="index.html" title="Back to Home"><img src="tux.png" alt="KArt's Linux Tux"></a>
+    <div style="flex:1">
+      <h1>KArt's Linux – Custom Kernel Catalog</h1>
+      <p>Security-hardened &amp; performance-tuned Linux kernels &bull; Multi-architecture builds &amp; VM Images</p>
+    </div>
+    <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Switch Light / Dark Mode" style="font-size:1.15rem;padding:6px 12px">🌙</button>
+  </header>
+
+  <nav class="tabs">
+    <a class="tab-btn " href="index.html">🟢 Stable Release</a>
+    <a class="tab-btn " href="mainline.html">🧪 Mainline (RC / Dev)</a>
+    <a class="tab-btn " href="longterm1.html">🛡️ Longterm 6.18</a>
+    <a class="tab-btn " href="longterm2.html">🛡️ Longterm 6.12</a>
+    <a class="tab-btn " href="vm.html">💿 VM Images</a>
+    <a class="tab-btn " href="release_history.html">📜 Release History</a>
+    <a class="tab-btn " href="tutorial.html">📖 Tutorial</a>
+    <a class="tab-btn " href="about.html">ℹ️ About</a>
+  </nav>
+
+  <div id="karts-breadcrumb" style="max-width:1320px;margin:8px auto 0 auto;padding:5px 14px;font-size:0.82rem;color:#64748b;display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+    <a href="index.html" style="color:#38bdf8;text-decoration:none">Home</a> <span>/</span> <strong>Redirect</strong>
+  </div>
+
+  <main>
+    <div class="box" style="text-align:center;padding:28px"><h2>🔄 Redirecting to Active Kernel Profile...</h2><p>This page or legacy profile has moved. Redirecting you automatically to the active catalog...</p><p><a href="index.html" class="badge">🟢 Go to Stable Catalog</a> &nbsp; <a href="matrix.html" class="badge">🧬 Config Matrix</a></p></div><script>const map={"dsk-and-x86": "index.html?profile=DSK-HOM-X86&view=info", "dsk-and-arm64": "index.html?profile=DSK-HOM-X86&view=info", "config": "matrix.html", "configs": "matrix.html", "longterm": "index.html", "lts": "index.html"};const slug=location.pathname.replace(/^\/+|\.html$/g,"").toLowerCase();const dest=map[slug]||"index.html";setTimeout(()=>location.replace(dest),600);</script>
+  </main>
+
+  <section>
+    
+  </section>
+
+  <footer style="text-align:center;padding:18px 10px 8px 10px;color:#4a5568;font-size:0.88rem;border-top:1px solid #cbd5e0;margin-top:10px">
+    &copy; <span id="copyright-year">2026</span> <strong>KArt's Linux</strong> &bull; Built from unmodified upstream Linux kernel sources (GPLv2) &bull; <a href="tutorial.html" style="color:#2b6cb0;text-decoration:none">Tutorial</a> &bull; <a href="about.html" style="color:#2b6cb0;text-decoration:none">About</a> &bull; <a href="about.html#feedback" style="color:#2b6cb0;text-decoration:none">Feedback</a> &bull; <a href="about.html#donate" style="color:#2b6cb0;text-decoration:none">Donate</a> &bull; <a href="https://x.com/kartslinux" target="_blank" rel="noopener" style="color:#2b6cb0;text-decoration:none"><svg style="width:0.95em;height:0.95em;vertical-align:-1px;fill:currentColor;margin-right:4px" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>@kartslinux</a> &bull; <a rel="me" href="https://mastodon.social/@kartslinux" target="_blank" rel="noopener" style="color:#2b6cb0;text-decoration:none"><svg style="width:0.95em;height:0.95em;vertical-align:-1px;fill:currentColor;margin-right:4px" viewBox="0 0 24 24"><path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309C3.882.692 1.496 2.518.917 5.127.64 6.412.61 7.837.661 9.143c.074 1.874.088 3.745.26 5.611.118 1.24.325 2.47.62 3.68.55 2.237 2.777 4.098 4.96 4.857 2.336.792 4.849.923 7.256.38.265-.061.527-.132.786-.213.585-.184 1.27-.39 1.774-.753a.057.057 0 0 0 .023-.043v-1.809a.052.052 0 0 0-.02-.041.053.053 0 0 0-.046-.01 20.282 20.282 0 0 1-4.709.545c-2.73 0-3.463-1.284-3.674-1.818a5.593 5.593 0 0 1-.319-1.433.053.053 0 0 1 .066-.054c1.517.363 3.072.546 4.632.546.376 0 .75 0 1.125-.01 1.57-.044 3.224-.124 4.768-.422.038-.008.077-.015.11-.024 2.435-.464 4.753-1.92 4.989-5.604.008-.145.03-1.52.03-1.67.002-.512.167-3.63-.024-5.545zm-3.748 9.195h-2.561V8.29c0-1.309-.55-1.976-1.67-1.976-1.23 0-1.846.79-1.846 2.35v3.403h-2.546V8.663c0-1.56-.617-2.35-1.848-2.35-1.112 0-1.668.668-1.67 1.977v6.218H4.822V8.102c0-1.31.337-2.35 1.011-3.12.696-.77 1.608-1.164 2.74-1.164 1.311 0 2.302.5 2.962 1.498l.638 1.06.638-1.06c.66-.999 1.65-1.498 2.96-1.498 1.13 0 2.043.395 2.74 1.164.675.77 1.012 1.81 1.012 3.12z"/></svg>Mastodon</a>
+  </footer>
+
+  <script>
+    function updateThemeBtn() {
+      const btn = document.getElementById('theme-toggle');
+      if (btn) btn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    }
+    function syncGiscusTheme() {
+      const iframe = document.querySelector('iframe.giscus-frame');
+      if (!iframe) return;
+      const g_dom = "giscus" + ".app";
+      const theme = document.body.classList.contains('dark') ? 'dark' : 'light';
+      iframe.contentWindow.postMessage({ giscus: { setConfig: { theme } } }, `https://${g_dom}`);
+    }
+    function toggleTheme() {
+      document.body.classList.toggle('dark');
+      localStorage.setItem('karts-theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+      updateThemeBtn();
+      syncGiscusTheme();
+    }
+    updateThemeBtn();
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = '✅';
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      });
+    }
+    function copyCrypto(elemId, btn) {
+      const addr = document.getElementById(elemId).textContent.trim();
+      navigator.clipboard.writeText(addr).then(() => {
+        const orig = btn.innerHTML;
+        btn.innerHTML = '<svg style="width:1.1em;height:1.1em;vertical-align:middle;fill:#38a169" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>';
+        setTimeout(() => { btn.innerHTML = orig; }, 1800);
+      });
+    }
+
+    const startYear = 2026;
+    const curYear = new Date().getFullYear();
+    document.getElementById('copyright-year').textContent = curYear > startYear ? `${startYear} - ${curYear}` : `${startYear}`;
+
+    function syncNavState(extraParts, urlTarget) {
+      const bc = document.getElementById('karts-breadcrumb');
+      if (bc) {
+        const baseHtml = bc.getAttribute('data-base') || bc.innerHTML;
+        if (!bc.getAttribute('data-base')) bc.setAttribute('data-base', baseHtml);
+        if (!extraParts || extraParts.length === 0) {
+          bc.innerHTML = baseHtml;
+        } else {
+          bc.innerHTML = baseHtml + extraParts.map(p => ' <span>/</span> <strong>' + p + '</strong>').join('');
+        }
+      }
+      if (urlTarget && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', urlTarget);
+      }
+    }
+    function setKartsBreadcrumb(extraParts) { syncNavState(extraParts, null); }
+
+    document.addEventListener("click", (e) => {
+      const dd = e.target.closest(".dropdown");
+      const cm = e.target.closest(".code-menu");
+      const mi = e.target.closest(".more-info");
+      const cfgDrawer = e.target.closest(".cfg-matrix-drawer");
+      const cfgTrigger = e.target.closest(".cfg-matrix-trigger");
+
+      document.querySelectorAll(".dropdown.open").forEach(el => { if (el !== dd) el.classList.remove("open"); });
+      document.querySelectorAll(".code-menu.open").forEach(el => { if (el !== cm) el.classList.remove("open"); });
+      document.querySelectorAll(".more-info.open").forEach(el => { if (el !== mi) el.classList.remove("open"); });
+
+      if (!cfgDrawer && !cfgTrigger) {
+        document.querySelectorAll(".cfg-matrix-drawer").forEach(el => { el.style.display = "none"; });
+      }
+
+      if (dd && e.target.closest(".badge")) dd.classList.toggle("open");
+      if (cm && e.target.closest(".code-link")) cm.classList.toggle("open");
+      if (mi && e.target.closest(".info-badge")) mi.classList.toggle("open");
+
+      const openMi = document.querySelector(".more-info.open .info-panel");
+      const openCm = document.querySelector(".code-menu.open");
+      const openCfg = Array.from(document.querySelectorAll(".cfg-matrix-drawer")).find(el => el.style.display === "block");
+
+      if (openMi) {
+        const tag = openMi.getAttribute("data-tag") || "";
+        const code = tag.replace(/^v[^-]+-/, "");
+        syncNavState(["More info", code], "?profile=" + encodeURIComponent(code) + "&view=info");
+      } else if (openCm) {
+        const codeTxt = (openCm.querySelector(".code-link")?.textContent || "").trim();
+        syncNavState([codeTxt], "?profile=" + encodeURIComponent(codeTxt));
+      } else if (openCfg) {
+        syncNavState(["Cross-Reference"], "?view=configs");
+      } else {
+        syncNavState([], location.pathname);
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        document.querySelectorAll(".cfg-matrix-drawer").forEach(el => { el.style.display = "none"; });
+        document.querySelectorAll(".dropdown.open, .code-menu.open, .more-info.open").forEach(el => el.classList.remove("open"));
+        syncNavState([], location.pathname);
+      }
+    });
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      const panels = document.querySelectorAll('.info-panel[data-tag]');
+      const ftpLinks = document.querySelectorAll('.ftp-file');
+      if (!panels.length && !ftpLinks.length) return;
+      try {
+        const host = "api." + "github.com";
+        const u = "kartslinux";
+        const res = await fetch(`https://${host}/repos/${u}/${u}.github.io/releases?per_page=50`);
+        if (!res.ok) return;
+        const releases = await res.json();
+        const byTag = {};
+        releases.forEach(r => { byTag[r.tag_name] = r.assets || []; });
+
+        document.querySelectorAll('.info-panel[data-tag]').forEach(panel => {
+          const assets = (byTag[panel.getAttribute('data-tag')] || []).filter(a => a.name !== 'SHA256SUMS.txt');
+          if (assets.length > 0) {
+            const items = assets.map(a => {
+              const sz = a.size >= 1048576 ? (a.size / 1048576).toFixed(2) + ' MB' : (a.size / 1024).toFixed(1) + ' KB';
+              return `<li><a href="${a.browser_download_url}" style="color:#2b6cb0;text-decoration:none"><code>${a.name}</code></a> <strong style="white-space:nowrap">(${sz})</strong></li>`;
+            }).join('');
+            panel.insertAdjacentHTML('beforeend', `<hr style="border:0;border-top:1px solid #e2e8f0;margin:8px 0"><strong>Downloads:</strong><ul style="margin:4px 0 0 18px;padding:0;font-size:0.8rem">${items}</ul>`);
+          }
+        });
+
+        const byUrl = {};
+        releases.forEach(r => (r.assets || []).forEach(a => {
+          byUrl[a.browser_download_url] = { size: a.size, sha: (a.digest || '').replace(/^sha256:/, '') };
+        }));
+        ftpLinks.forEach(lnk => {
+          const meta = byUrl[lnk.getAttribute('href')];
+          if (meta) {
+            const sz = meta.size >= 1048576 ? (meta.size / 1048576).toFixed(2) + ' MB' : (meta.size / 1024).toFixed(1) + ' KB';
+            lnk.insertAdjacentHTML('afterend', `<span class="ftp-size">${sz}</span>`);
+            if (meta.sha) {
+              const row = lnk.closest('.ftp-row');
+              if (row) row.insertAdjacentHTML('beforeend', `<button type="button" class="ftp-copy" onclick="copyText('${meta.sha}', this)" title="Copy SHA256: ${meta.sha}">🔒</button>`);
+            }
+          }
+        });
+      } catch (e) {}
+    });
+  
+    document.querySelectorAll('.box pre, .tut-body pre, .code-box, .cmd-box, details pre').forEach(box => {
+      if (box.querySelector('.cmd-copy-btn')) return;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cmd-copy-btn';
+      btn.textContent = '📋 Copy';
+      btn.onclick = () => {
+        const codeEl = box.querySelector('code') || box;
+        const text = codeEl.innerText.replace(/📋 Copy|✅ Copied!/g, '').trim();
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = '✅ Copied!';
+          setTimeout(() => { btn.textContent = '📋 Copy'; }, 1600);
+        });
+      };
+      box.appendChild(btn);
+    });
+
+  
+    function openTargetAccordion() {
+      if (!location.hash) return;
+      const target = document.querySelector(location.hash);
+      if (target && target.tagName === 'DETAILS') {
+        target.open = true;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+    openTargetAccordion();
+    window.addEventListener('hashchange', openTargetAccordion);
+
+    document.querySelectorAll('details.tut-acc[id] > summary').forEach(sum => {
+      const det = sum.parentElement;
+      const a = document.createElement('a');
+      a.href = '#' + det.id;
+      a.title = 'Copy direct link to this section';
+      a.textContent = ' 🔗';
+      a.style.cssText = 'text-decoration:none;opacity:0.55;font-size:0.85em;margin-left:6px;';
+      a.onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const url = location.origin + location.pathname + '#' + det.id;
+        history.replaceState(null, '', '#' + det.id);
+        navigator.clipboard.writeText(url);
+        a.textContent = ' ✅';
+        setTimeout(() => { a.textContent = ' 🔗'; }, 1400);
+      };
+      sum.appendChild(a);
+    });
+
+  </script>
+</body>
+</html>
