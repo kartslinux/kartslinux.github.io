@@ -1,0 +1,11 @@
+Origin: KArt's Linux
+Label: KArt's Linux (lts-6.18)
+Suite: lts-6.18
+Codename: lts-6.18
+Date: Sat, 02 Jan 2027 10:21:41 GMT
+Architectures: amd64
+Components: main
+Description: Automated PGP-verified KArt's Linux Kernel Repository (lts-6.18)
+SHA256:
+ 56c4ab02972a33a6bdefd6809cce5001a4f22c2f8aaba37ce4d020fb23d722b4 1584 main/binary-amd64/Packages
+ a8c62ab5ae6efdc7107abd4f067862f3b1fde6f133b40ee5e1676d16faac633f 503 main/binary-amd64/Packages.gz

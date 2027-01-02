@@ -1,0 +1,43 @@
+Package: linux-image-6.18.71-karts-srv-off
+Version: 6.18.71-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/lts-6.18/linux-image-6.18.71-karts-srv-off_6.18.71-1_amd64.deb
+Size: 8482116
+SHA256: a6095ca0dba4419a159861e297029efa35cb30935b52bee313cc59c9ecff046b
+Description: KArt's Linux custom kernel (SRV-OFF-X86, lts-6.18)
+
+Package: linux-image-6.18.71-karts-srv-cld
+Version: 6.18.71-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/lts-6.18/linux-image-6.18.71-karts-srv-cld_6.18.71-1_amd64.deb
+Size: 8433514
+SHA256: 8c6196d970ebe983228f09325a22d09d4d5aadded7dd622bfb9f9a242e5294c1
+Description: KArt's Linux custom kernel (SRV-CLD-X86, lts-6.18)
+
+Package: linux-headers-6.18.71-karts-dsk-hom
+Version: 6.18.71-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/lts-6.18/linux-headers-6.18.71-karts-dsk-hom_6.18.71-1_amd64.deb
+Size: 9680318
+SHA256: 1e68469895c3a80440c5072ea7f216993f2d7e86350729004207c6399a7ab675
+Description: KArt's Linux custom kernel (DSK-HOM-X86, lts-6.18)
+
+Package: linux-image-6.18.71-karts-dsk-hom
+Version: 6.18.71-1
+Architecture: amd64
+Maintainer: KArt's Linux <kartslinux@gmail.com>
+Section: kernel
+Priority: optional
+Filename: pool/lts-6.18/linux-image-6.18.71-karts-dsk-hom_6.18.71-1_amd64.deb
+Size: 12365678
+SHA256: e91c79ee389f95b17b5da7ea9cd9067cbc59c5f37c7da4d071f52ef0353c2448
+Description: KArt's Linux custom kernel (DSK-HOM-X86, lts-6.18)

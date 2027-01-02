@@ -50,6 +50,10 @@
     <a class="tab-btn " href="about.html">ℹ️ About</a>
   </nav>
 
+  <div id="karts-breadcrumb" style="max-width:1320px;margin:8px auto 0 auto;padding:5px 14px;font-size:0.82rem;color:#64748b;display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+    <a href="index.html" style="color:#38bdf8;text-decoration:none">Home</a> <span>/</span> <strong>Release History</strong>
+  </div>
+
   <main>
     <div class="box" id="upstream-heatmap">
   <h2>🔥 Upstream Update Priority Matrix (7.3.10 &rarr; 7.3.11)</h2>
@@ -169,16 +173,60 @@
     const curYear = new Date().getFullYear();
     document.getElementById('copyright-year').textContent = curYear > startYear ? `${startYear} - ${curYear}` : `${startYear}`;
 
+    function setKartsBreadcrumb(extraParts) {
+      const bc = document.getElementById('karts-breadcrumb');
+      if (!bc) return;
+      const baseHtml = bc.getAttribute('data-base') || bc.innerHTML;
+      if (!bc.getAttribute('data-base')) bc.setAttribute('data-base', baseHtml);
+      if (!extraParts || extraParts.length === 0) {
+        bc.innerHTML = baseHtml;
+      } else {
+        bc.innerHTML = baseHtml + extraParts.map(p => ' <span>/</span> <strong>' + p + '</strong>').join('');
+      }
+    }
+
     document.addEventListener("click", (e) => {
       const dd = e.target.closest(".dropdown");
       const cm = e.target.closest(".code-menu");
       const mi = e.target.closest(".more-info");
+      const cfgDrawer = e.target.closest(".cfg-matrix-drawer");
+      const cfgTrigger = e.target.closest(".cfg-matrix-trigger");
+
       document.querySelectorAll(".dropdown.open").forEach(el => { if (el !== dd) el.classList.remove("open"); });
       document.querySelectorAll(".code-menu.open").forEach(el => { if (el !== cm) el.classList.remove("open"); });
       document.querySelectorAll(".more-info.open").forEach(el => { if (el !== mi) el.classList.remove("open"); });
+
+      if (!cfgDrawer && !cfgTrigger) {
+        document.querySelectorAll(".cfg-matrix-drawer").forEach(el => { el.style.display = "none"; });
+      }
+
       if (dd && e.target.closest(".badge")) dd.classList.toggle("open");
       if (cm && e.target.closest(".code-link")) cm.classList.toggle("open");
       if (mi && e.target.closest(".info-badge")) mi.classList.toggle("open");
+
+      const openMi = document.querySelector(".more-info.open .info-panel");
+      const openCm = document.querySelector(".code-menu.open");
+      const openCfg = Array.from(document.querySelectorAll(".cfg-matrix-drawer")).find(el => el.style.display === "block");
+
+      if (openMi) {
+        const tag = openMi.getAttribute("data-tag") || "";
+        const code = tag.replace(/^v[^-]+-/, "");
+        setKartsBreadcrumb(["More info", code]);
+      } else if (openCm) {
+        const codeTxt = (openCm.querySelector(".code-link")?.textContent || "").trim();
+        setKartsBreadcrumb([codeTxt]);
+      } else if (openCfg) {
+        setKartsBreadcrumb(["Cross-Reference"]);
+      } else {
+        setKartsBreadcrumb([]);
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        document.querySelectorAll(".cfg-matrix-drawer").forEach(el => { el.style.display = "none"; });
+        document.querySelectorAll(".dropdown.open, .code-menu.open, .more-info.open").forEach(el => el.classList.remove("open"));
+        setKartsBreadcrumb([]);
+      }
     });
 
     document.addEventListener("DOMContentLoaded", async () => {
